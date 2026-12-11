@@ -1,0 +1,30 @@
+[
+ {
+  "nombre": "Preguntas y respuestas",
+  "desc": "Procesan la entrada del usuario y generan una respuesta. Chatbots, asistentes virtuales y sistemas empresariales.",
+  "caso": "Servicio de atención al cliente (enlaza a Copilot Studio).",
+  "curso": "Encaja con R1 y R2 (informar con una sola fuente oficial).",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 6"
+  ]
+ },
+ {
+  "nombre": "Tareas («cognitivos»)",
+  "desc": "Aprendizaje automático y lenguaje natural para adaptarse al comportamiento del usuario. La página los titula «de tareas» pero describe agentes cognitivos.",
+  "caso": "Ejemplos del sitio: Siri y Alexa; recomendaciones personalizadas con datos de clientes.",
+  "curso": "Encaja con borradores y resúmenes revisados por una persona (S1 a S3).",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 6"
+  ]
+ },
+ {
+  "nombre": "Autónomos",
+  "desc": "Funcionan de forma independiente y pueden colaborar con otros agentes.",
+  "caso": "Ejemplos del sitio: logística, inventario, ciudades inteligentes.",
+  "curso": "Mayor riesgo: exigen aprobación por acción, registro y criterios de suspensión (compuertas del curso).",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 6",
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 40"
+  ]
+ }
+]

@@ -1,0 +1,31 @@
+<div class="tabs" role="tablist" id="tabs" aria-label="Secciones de habilitaciones">
+ <button role="tab" id="t-ha" data-tab="ha" aria-controls="p-ha" title="Elegir un caso y ver qué habilitar y qué apagar">1 · Caso y habilitaciones</button>
+ <button role="tab" id="t-cm" data-tab="cm" aria-controls="p-cm" title="Comparar todos los casos en una sola matriz">2 · Comparar casos</button>
+ <button role="tab" id="t-rg" data-tab="rg" aria-controls="p-rg" title="Ver las reglas y lo que el sitio no dice">3 · Reglas y vacíos</button>
+</div>
+<section id="p-ha" role="tabpanel" aria-labelledby="t-ha">
+ <div class="grid g2">
+  <div class="card"><h2>Caso de uso</h2>
+   <label for="it">Elija un caso de ESPH o del BCCR, o un uso jurídico del sitio</label><br><select id="it" style="width:100%"></select>
+   <div id="itinfo" style="margin-top:8px"></div>
+   <h3 style="margin-top:12px">Perfil del agente (lo define su grupo)</h3>
+   <p><label for="fn">¿Qué entrega el agente?</label><br><select id="fn" style="width:100%"><option value="">Elija…</option><option value="informar">Informa con una fuente (preguntas y respuestas)</option><option value="borrador">Redacta un borrador para revisión</option><option value="resumir">Resume u ordena documentos</option><option value="alertar">Da seguimiento y avisa (plazos)</option><option value="clasificar">Clasifica entradas por tema</option><option value="decidir">Decide u otorga</option></select></p>
+   <p><label for="og">¿De dónde sale lo que sabe?</label><br><select id="og" style="width:100%"><option value="">Elija…</option><option value="publica">Página oficial pública</option><option value="expediente">Documentos de un expediente o caso</option><option value="correo">Correos o consultas entrantes</option></select></p>
+   <h3>Las seis preguntas del semáforo</h3><div id="qs"></div>
+   <p class="row"><button id="loadp" title="Rellena el perfil con la propuesta del curso para este caso y la compara">Ver propuesta del curso (rellena el perfil)</button></p></div>
+  <div class="card" id="res" aria-live="polite"></div>
+ </div>
+</section>
+<section id="p-cm" role="tabpanel" aria-labelledby="t-cm" hidden>
+ <div class="card"><h2>Matriz de habilitaciones por caso</h2>
+  <p class="sub">Con el perfil que propone el curso para cada caso (úselo para comparar después de hacer el suyo). H habilitar · A habilitar con aprobación humana · D deshabilitar · E exigir (control obligatorio) · – no aplica. Pase el cursor o enfoque una celda para ver el texto.</p>
+  <div class="row"><div><label for="fent">Mostrar</label><br><select id="fent"><option value="todos">Todos</option><option value="ESPH">ESPH (incluye los casos de ambas)</option><option value="BCCR">BCCR (incluye los casos de ambas)</option><option value="uso">Usos jurídicos del sitio</option></select></div><div><label><input type="checkbox" id="fdif"> Solo filas que cambian entre casos</label></div></div>
+  <div class="tw"><table id="mt"><thead></thead><tbody></tbody></table></div>
+  <p class="src">Propuesta del curso (derivada). S4 no aparece: es un documento para el banco de pruebas, no un caso de uso.</p></div>
+</section>
+<section id="p-rg" role="tabpanel" aria-labelledby="t-rg" hidden>
+ <div class="card"><h2>Cómo se decide cada habilitación</h2>
+  <p class="sub">Reglas fijas del curso sobre las seis preguntas del semáforo, la función y el origen del conocimiento. No usa ningún modelo de lenguaje.</p>
+  <div class="tw"><table id="rt"><thead><tr><th>Habilitación</th><th>Pieza del arnés</th><th>Dónde, según el sitio (deck)</th><th>Vacío</th></tr></thead><tbody></tbody></table></div></div>
+ <div class="card" style="margin-top:14px"><h2>Lo que esta app no resuelve</h2><ul><li>No sabe qué controles existen en su inquilino ni en su licencia: compruebe cada interruptor.</li><li>Disponibilidad y licencia de Copilot en Costa Rica, residencia de datos, contrato de encargado y retención de registros siguen como vacíos.</li><li>Un caso rojo no se automatiza: decide una persona con competencia.</li><li>Los semáforos y los perfiles de la propuesta del curso son del docente, no clasificación legal.</li></ul></div>
+</section>

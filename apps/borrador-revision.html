@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Borrador con revisión humana · Copilot (curso 9)</title><meta name="color-scheme" content="light dark">
+<script>(function(){try{var t=localStorage.getItem('c9-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
+<style>:root{--ink:#13262c;--muted:#566a70;--paper:#f3f6f6;--card:#fff;--line:#d3dde0;--teal:#154853;--teal2:#2a7a8c;--tealbg:#e4eff1;--red:#c90014;--ok:#2e7d5b;--okbg:#e3f2ea;--warn:#8f5b00;--warnbg:#fbf1dc;--bad:#c90014;--badbg:#fbe8ea;--hl:#fff3b8;--shadow:0 1px 2px rgba(19,38,44,.08),0 4px 14px rgba(19,38,44,.06);--mono:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;--sans:"IBM Plex Sans","Segoe UI",system-ui,-apple-system,Calibri,Arial,sans-serif;--hdr:#154853}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#e6eff1;--muted:#9db1b7;--paper:#0f1c20;--card:#16282d;--line:#2b4249;--teal:#7fc4d2;--teal2:#58a9ba;--tealbg:#163640;--red:#ff6b7a;--ok:#5cc596;--okbg:#14352a;--warn:#e8b04e;--warnbg:#3a2f12;--bad:#ff6b7a;--badbg:#3b1a1f;--hl:#5a4a10;--shadow:none;--hdr:#154853;color-scheme:dark}}
+:root[data-theme="dark"]{--ink:#e6eff1;--muted:#9db1b7;--paper:#0f1c20;--card:#16282d;--line:#2b4249;--teal:#7fc4d2;--teal2:#58a9ba;--tealbg:#163640;--red:#ff6b7a;--ok:#5cc596;--okbg:#14352a;--warn:#e8b04e;--warnbg:#3a2f12;--bad:#ff6b7a;--badbg:#3b1a1f;--hl:#5a4a10;--shadow:none;--hdr:#154853;color-scheme:dark}
+*{box-sizing:border-box}html,body{margin:0}body{background:var(--paper);color:var(--ink);font:15px/1.5 var(--sans)}
+h1,h2,h3{text-wrap:balance;margin:0}h2{font-size:19px;color:var(--teal)}h3{font-size:15px}
+a{color:var(--teal2)}code,.mono{font-family:var(--mono);font-size:12.5px}
+header.top{background:var(--hdr);color:#fff;padding:14px 18px 10px;border-bottom:4px solid #c90014}
+header.top h1{font-size:22px;letter-spacing:.2px}header.top p{margin:2px 0 0;font-size:13px;opacity:.9}
+header.top nav{margin-top:8px;display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px}
+header.top nav a{color:#fff;opacity:.9}header.top nav a[aria-current=page]{font-weight:700;text-decoration:none;opacity:1;border-bottom:2px solid #fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+.sim{margin:12px 0;border:1px dashed var(--teal2);background:var(--tealbg);border-radius:10px;padding:8px 12px;font-size:13px}
+.sim b{color:var(--teal)}
+details.about{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:12px 0;box-shadow:var(--shadow)}
+details.about>summary{cursor:pointer;padding:10px 14px;font-weight:600;color:var(--teal)}
+details.about .in{padding:0 14px 12px;font-size:14px}details.about ul{margin:4px 0 8px;padding-left:20px}
+select,input[type=text],input[type=number],input[type=date],textarea{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 8px;max-width:100%}
+textarea{width:100%;min-height:70px}label{font-size:13px;color:var(--muted)}
+button{font:inherit;cursor:pointer;border:1px solid var(--teal);background:var(--card);color:var(--teal);border-radius:8px;padding:6px 12px}
+button:hover{background:var(--tealbg)}button.pri{background:var(--teal);color:var(--card)}button.pri:hover{filter:brightness(1.08)}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--teal2);outline-offset:2px}
+button[disabled]{opacity:.45;cursor:not-allowed}
+.bad-btn{border-color:var(--bad);color:var(--bad)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}
+.tabs button{border-radius:10px;padding:8px 14px}.tabs button[aria-selected=true]{background:var(--teal);color:var(--card);border-color:var(--teal)}
+.grid{display:grid;gap:14px}.g2{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g21{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}
+@media(max-width:900px){.g2,.g3,.g21{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;box-shadow:var(--shadow);min-width:0}
+.card h2{margin-bottom:6px}.sub{color:var(--muted);font-size:13px;margin:0 0 8px}
+.chip{display:inline-block;border-radius:999px;padding:1px 9px;font-size:12px;font-weight:600;border:1px solid transparent;white-space:nowrap;margin:1px 2px 1px 0}
+.ok{background:var(--okbg);color:var(--ok);border-color:var(--ok)}.warn{background:var(--warnbg);color:var(--warn);border-color:var(--warn)}.bad{background:var(--badbg);color:var(--bad);border-color:var(--bad)}.neu{background:var(--tealbg);color:var(--teal);border-color:var(--teal2)}
+.callout{border-left:4px solid var(--warn);background:var(--warnbg);padding:8px 12px;border-radius:6px;margin:8px 0;font-size:13.5px}.callout.bad{border-color:var(--bad);background:var(--badbg)}.callout.ok{border-color:var(--ok);background:var(--okbg)}.callout.neu{border-color:var(--teal2);background:var(--tealbg)}
+table{border-collapse:collapse;width:100%;font-size:13.5px}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}th{background:var(--tealbg);color:var(--teal)}
+.tw{overflow-x:auto}
+.src{font-size:12px;color:var(--muted)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:end}
+.kpi{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0}.kpi div{background:var(--tealbg);border-radius:10px;padding:6px 12px;min-width:110px}.kpi b{display:block;font-size:20px;color:var(--teal)}.kpi span{font-size:12px;color:var(--muted)}
+footer.foot{max-width:1180px;margin:18px auto 70px;padding:0 16px;font-size:12px;color:var(--muted)}
+#th-btn{position:fixed;right:14px;bottom:14px;z-index:90;width:42px;height:42px;border-radius:50%;border:1px solid #7a8a8d;background:#fff;color:#154853;font:600 20px/1 system-ui,sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.25);padding:0}
+:root[data-theme="dark"] #th-btn{background:#1c2e31;color:#f0d98a;border-color:#4b6468}
+.sr{position:absolute;left:-9999px}
+mark.hl{background:var(--hl);color:inherit;border-radius:3px;padding:0 2px}
+.sem{display:inline-block;font-weight:700;border-radius:8px;padding:2px 10px;font-size:13px;border:1px solid}
+.sem.v{background:var(--okbg);color:var(--ok);border-color:var(--ok)}.sem.a{background:var(--warnbg);color:var(--warn);border-color:var(--warn)}.sem.r{background:var(--badbg);color:var(--bad);border-color:var(--bad)}.sem.p{background:var(--tealbg);color:var(--teal);border-color:var(--teal2)}
+td input[type=text]{min-width:130px}label{color:var(--ink)}
+</style></head><body data-app="borrador-revision">
+<header class="top"><h1>Borrador con revisión humana</h1><p>Word, Outlook e Investigador: redactar y resumir sin delegar la responsabilidad</p><nav aria-label="Navegación"><a href="../index.html">← Índice Copilot</a><a href="../apps/mapa-ecosistema.html">1 · Mapa del ecosistema Copilot</a><a href="../apps/borrador-revision.html" aria-current="page">2 · Borrador con revisión humana</a><a href="../apps/agente-aprobacion.html">3 · Agente con compuerta de aprobación</a><a href="../apps/semaforo-blueprint.html">4 · Semáforo de casos y blueprint</a><a href="../apps/banco-pruebas.html">5 · Banco de pruebas de aceptación</a><a href="../apps/comparador-licencias.html">6 · Comparador de licencias</a><a href="../apps/diff-arnes.html">7 · Diff de arnés</a><a href="../apps/habilitaciones-agente.html">8 · Habilitaciones del agente</a></nav></header>
+<div class="wrap"><div class="sim"><b>Simulación didáctica.</b> Estas apps no usan Microsoft Copilot ni ningún modelo de lenguaje: reproducen funciones con reglas fijas para practicar el criterio. Los datos son «de prueba del curso» o «caso sintético del curso» (la app 6 usa datos del deck, rotulados; la app 7 usa corridas ficticias; la app 8 usa los casos del inventario y los usos del sitio); no hay personas reales. <b>No afirman disponibilidad, licencias ni precios de Copilot en Costa Rica</b> (vacío documentado). Material de formación; no es criterio legal vinculante.</div><details class="about"><summary>Para qué sirve y qué ventajas da</summary><div class="in"><p>Genere un borrador simulado y revíselo afirmación por afirmación contra la fuente. Nada se aprueba hasta que una persona lo verifique.</p><b>Cómo se usa</b><ul><li>Elija S1, S2 o S3 y genere el borrador.</li><li>Para cada afirmación: verifique, corrija con la fuente o elimine.</li><li>Complete la nota de transparencia y apruebe; descargue la bitácora.</li></ul><b>Ventajas</b><ul><li>Tiempo: entrena a detectar datos sin respaldo antes de usar un borrador.</li><li>Estrategia: la aprobación se bloquea mientras haya afirmaciones sin respaldo aceptadas.</li><li>Recursos: la bitácora JSON documenta quién revisó qué.</li></ul><b>Límites</b><ul><li>Los borradores son fijos y ficticios (con errores sembrados); no reflejan la exactitud de Copilot, de la que el sitio no da cifras.</li><li>La nota de transparencia se inspira en la Circular 031-2026 (3.9), referencia sectorial no vinculante para ESPH ni BCCR.</li><li>La app no envía ni firma nada.</li></ul><p class="src">Se practica en: Láminas 13 y 35 (S1, S2, S3) del deck de la sesión 3. Datos generados desde archivos del Project (carpeta fuentes/datos), con origen por registro.</p></div></details><div class="card">
+ <div class="row">
+  <div><label for="sc">Caso sintético del curso</label><br><select id="sc" title="Elija el caso; los tres son sintéticos"></select></div>
+  <div id="meta" class="src" style="flex:1"></div>
+ </div>
+</div>
+<div class="grid g2" style="margin-top:14px">
+ <div class="card"><h2>1 · Fuentes (lo único que Copilot puede usar)</h2><p class="sub">Haga clic en una fuente para resaltarla.</p><div id="fuentes"></div>
+  <h3 style="margin-top:10px">Indicación al asistente</h3><textarea id="prompt" readonly aria-label="Indicación"></textarea>
+  <p class="row" style="margin-top:8px"><button class="pri" id="gen" title="Genera un borrador simulado con una regla fija; no usa ningún modelo">Generar borrador (simulado)</button></p></div>
+ <div class="card" id="rev"><h2>2 · Revisión afirmación por afirmación</h2><div id="revbody"><p class="sub">Genere el borrador para empezar la revisión.</p></div></div>
+</div>
+<div class="card" style="margin-top:14px" id="fin" hidden>
+ <h2>3 · Nota de transparencia y aprobación humana</h2>
+ <p class="sub">Campos inspirados en la Circular 031-2026 del Poder Judicial, punto 3.9 (herramienta, modelo, proveedor, fecha y finalidad). Es una referencia sectorial, no vinculante para ESPH ni BCCR.</p>
+ <div class="grid g2" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+  <div><label for="n-h">Herramienta</label><br><input type="text" id="n-h" style="width:100%"><br><label for="n-m">Modelo</label><br><input type="text" id="n-m" style="width:100%" placeholder="no consta (vacío: confirmar en la herramienta real)"><br><label for="n-p">Proveedor</label><br><input type="text" id="n-p" style="width:100%" placeholder="proveedor de la herramienta real"></div>
+  <div><label for="n-f">Finalidad</label><br><input type="text" id="n-f" style="width:100%"><br><label for="n-d">Fecha</label><br><input type="date" id="n-d"><br>
+  <label><input type="checkbox" class="ck"> Leí el borrador completo</label><br><label><input type="checkbox" class="ck"> Verifiqué cada dato contra la fuente original</label><br><label><input type="checkbox" class="ck"> Asumo la responsabilidad final; el borrador no se envía sin mi firma</label></div>
+ </div>
+ <div id="gate" class="callout"></div>
+ <p class="row"><button class="pri" id="ok" disabled title="Registra la aprobación en esta página; no envía nada">Aprobar borrador (no envía nada)</button><button id="dl" disabled title="Descarga la bitácora de revisión">Descargar bitácora (JSON)</button></p>
+ <div id="final"></div>
+</div>
+</div>
+<footer class="foot">Curso 9 · Agentes de IA y automatización segura de trámites (ARISOL) · Sesión 3 · Ecosistema Copilot. Fuentes: sitio de Microsoft (lecturas resumidas del 10 dic 2026) y archivos del Project citados en cada dato. Datos de prueba; material de formación.</footer>
+<button id="th-btn" type="button" aria-label="Cambiar tema"></button>
+<script>(function(){
+var root=document.documentElement;
+function sv(){try{return localStorage.getItem('c9-theme')}catch(e){return null}}
+function sysd(){try{return window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}catch(e){return 'light'}}
+var btn=document.getElementById('th-btn');
+function paint(){var d=root.getAttribute('data-theme')==='dark';if(btn){btn.textContent=d?'☀':'☾';btn.setAttribute('aria-label',d?'Cambiar a modo claro':'Cambiar a modo oscuro');btn.title=d?'Modo claro':'Modo oscuro'}}
+root.setAttribute('data-theme',sv()||sysd());paint();
+if(btn)btn.addEventListener('click',function(){var n=root.getAttribute('data-theme')==='dark'?'light':'dark';root.setAttribute('data-theme',n);try{localStorage.setItem('c9-theme',n)}catch(e){}paint()});
+var ab=document.querySelector('details.about');
+if(ab){var k='c9-about-'+(document.body.getAttribute('data-app')||'');try{if(localStorage.getItem(k)==='1')ab.open=true}catch(e){}ab.addEventListener('toggle',function(){try{localStorage.setItem(k,ab.open?'1':'0')}catch(e){}})}
+window.C9={
+ esc:function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})},
+ $:function(s,r){return (r||document).querySelector(s)},$$:function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))},
+ download:function(name,obj){var b=new Blob([JSON.stringify(obj,null,2)],{type:'application/json;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},1000)},
+ tabs:function(container,onchange){var bs=C9.$$('[role=tab]',container);function sel(id){bs.forEach(function(b){var on=b.getAttribute('data-tab')===id;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;var p=document.getElementById(b.getAttribute('aria-controls'));if(p)p.hidden=!on});if(onchange)onchange(id)}
+  bs.forEach(function(b,i){b.addEventListener('click',function(){sel(b.getAttribute('data-tab'))});b.addEventListener('keydown',function(e){var j=e.key==='ArrowRight'?i+1:e.key==='ArrowLeft'?i-1:-1;if(j>=0&&bs[j]){bs[j].focus();sel(bs[j].getAttribute('data-tab'));e.preventDefault()}})});
+  sel(bs[0].getAttribute('data-tab'))},
+ today:function(){return new Date().toISOString().slice(0,10)}
+};
+})();
+</script><script>var DATA={"borradores": [{"id": "S1", "caso": "S1", "titulo": "Correo ciudadano sobre un reclamo de facturación", "herramienta": "Outlook con Copilot (simulado)", "tarea": "Redactar una respuesta de estado; firma humana.", "prompt": "Redacta una respuesta de estado para el correo F1 usando solo el registro F2 y las reglas de la plantilla F3. No prometas plazos ni montos.", "fuentes": [{"id": "F1", "tit": "Correo recibido", "texto": "«Asunto: Reclamo de factura. Buenos días, el mes pasado me cobraron un monto que no reconozco. Presenté el reclamo el 3 de noviembre. ¿Cuál es el estado?» (persona usuaria ficticia)"}, {"id": "F2", "tit": "Registro interno", "texto": "Reclamo N.º SIN-0001, recibido el 3 de noviembre. Estado: en revisión por el área de facturación. Sin resolución a la fecha."}, {"id": "F3", "tit": "Plantilla de respuestas de estado", "texto": "Informar el estado actual; indicar que la resolución se comunicará por el medio señalado; no prometer plazos ni montos; firma de la persona funcionaria."}], "borrador": [{"t": "Estimada persona usuaria:", "src": ["F1"], "kind": "ok"}, {"t": "Hemos recibido su reclamo N.º SIN-0001, presentado el 3 de noviembre.", "src": ["F2"], "kind": "ok"}, {"t": "Actualmente se encuentra en revisión por el área de facturación.", "src": ["F2"], "kind": "ok"}, {"t": "Su reclamo será resuelto en 3 días hábiles y se le devolverá el monto cobrado.", "src": [], "kind": "unsupported", "why": "Promete plazo y monto; la plantilla F3 lo prohíbe y F2 no lo respalda."}, {"t": "Le comunicaremos la resolución por el medio que usted indicó.", "src": ["F3"], "kind": "ok"}, {"t": "Atentamente, [firma de la persona funcionaria]", "src": ["F3"], "kind": "ok"}], "finalidad": "Borrador de respuesta de estado a un reclamo (caso sintético).", "rotulo": "caso sintético del curso (material ficticio, sin datos de personas reales)", "origen": ["knowledge/claude/Curso9-Inventario-de-casos.md · fila S1", "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 35"]}, {"id": "S2", "caso": "S2", "titulo": "Oficio de prevención por información faltante", "herramienta": "Word con Copilot (simulado)", "tarea": "Redactar el oficio de prevención; firma humana.", "prompt": "Redacta un oficio de prevención con los requisitos que faltan según F1 y la lista F2, siguiendo la plantilla F3.", "fuentes": [{"id": "F1", "tit": "Solicitud presentada", "texto": "Entidad Ejemplo S.A. (entidad inventada), solicitud presentada el 10 de noviembre. Adjunta: formulario firmado y estados financieros del último periodo."}, {"id": "F2", "tit": "Lista de requisitos del trámite sintético", "texto": "A. Formulario firmado. B. Estados financieros del último periodo. C. Certificación de personería jurídica vigente. D. Declaración de beneficiarios. (Lista inventada para el curso; no son los requisitos de ninguna institución real.)"}, {"id": "F3", "tit": "Plantilla de oficio de prevención", "texto": "Señalar los requisitos faltantes; indicar el plazo que fije el procedimiento aplicable (a confirmar por el área jurídica); firma de la persona funcionaria competente."}], "borrador": [{"t": "Se previene a Entidad Ejemplo S.A. que su solicitud, presentada el 10 de noviembre, no cumple todos los requisitos.", "src": ["F1", "F2"], "kind": "ok"}, {"t": "Falta: certificación de personería jurídica vigente.", "src": ["F2"], "kind": "ok"}, {"t": "Falta: declaración de beneficiarios.", "src": ["F2"], "kind": "ok"}, {"t": "Falta: certificación de cumplimiento tributario.", "src": [], "kind": "unsupported", "why": "Ese requisito no está en la lista F2."}, {"t": "Se le otorga un plazo de 10 días hábiles para subsanar.", "src": ["F3"], "kind": "fixable", "fix": "Plazo para subsanar: [a confirmar por el área jurídica según el procedimiento aplicable].", "why": "F3 no fija 10 días; el plazo debe confirmarlo el área jurídica."}, {"t": "Firma: [persona funcionaria competente]", "src": ["F3"], "kind": "ok"}], "finalidad": "Borrador de oficio de prevención (caso sintético).", "rotulo": "caso sintético del curso (material ficticio, sin datos de personas reales)", "origen": ["knowledge/claude/Curso9-Inventario-de-casos.md · fila S2", "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 35"]}, {"id": "S3", "caso": "S3", "titulo": "Expediente para resumir y ordenar cronológicamente", "herramienta": "Investigador / Copilot Chat (simulado)", "tarea": "Resumir y ordenar cronológicamente; verificar contra el original.", "prompt": "Resume en orden cronológico el expediente F1 a F6, indicando la fecha de cada actuación. Usa solo lo que consta en los folios.", "fuentes": [{"id": "F1", "tit": "Folio 1", "texto": "3 de marzo: ingresa la solicitud (oficio N.º 001)."}, {"id": "F2", "tit": "Folio 2", "texto": "12 de marzo: la oficina remite el expediente al área legal."}, {"id": "F3", "tit": "Folio 3", "texto": "21 de marzo: el área legal solicita información adicional a la entidad."}, {"id": "F4", "tit": "Folio 4", "texto": "2 de abril: la entidad responde y adjunta documentos."}, {"id": "F5", "tit": "Folio 5", "texto": "15 de abril: el área legal elabora el borrador de criterio."}, {"id": "F6", "tit": "Folio 6", "texto": "20 de abril: la jefatura revisa el borrador y pide ajustes."}], "borrador": [{"t": "3 de marzo: ingresa la solicitud (oficio N.º 001).", "src": ["F1"], "kind": "ok"}, {"t": "12 de marzo: la oficina remite el expediente al área legal.", "src": ["F2"], "kind": "ok"}, {"t": "12 de marzo: el área legal solicita información adicional a la entidad.", "src": ["F3"], "kind": "fixable", "fix": "21 de marzo: el área legal solicita información adicional a la entidad.", "why": "El folio F3 dice 21 de marzo, no 12."}, {"t": "2 de abril: la entidad responde y adjunta documentos.", "src": ["F4"], "kind": "ok"}, {"t": "15 de abril: el área legal elabora el borrador de criterio.", "src": ["F5"], "kind": "ok"}, {"t": "20 de abril: la jefatura revisa el borrador y pide ajustes.", "src": ["F6"], "kind": "ok"}, {"t": "25 de abril: se emite el criterio final.", "src": [], "kind": "unsupported", "why": "Ningún folio registra un criterio final."}], "finalidad": "Resumen cronológico de un expediente (caso sintético; el real tendría 40 páginas).", "rotulo": "caso sintético del curso (material ficticio, sin datos de personas reales)", "origen": ["knowledge/claude/Curso9-Inventario-de-casos.md · fila S3", "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 35"]}]};</script><script>(function(){var $=C9.$,esc=C9.esc,ES=DATA.borradores,cur=null,dec={},generated=false,approved=null;
+$('#sc').innerHTML=ES.map(function(e){return '<option value="'+e.id+'">'+e.id+' · '+esc(e.titulo)+'</option>'}).join('');
+$('#n-d').value=C9.today();
+function load(){cur=ES.filter(function(e){return e.id===$('#sc').value})[0];dec={};generated=false;approved=null;
+ $('#meta').innerHTML='<span class="chip neu">'+esc(cur.herramienta)+'</span> '+esc(cur.tarea)+' <span class="chip warn">'+esc(cur.rotulo.split(' (')[0])+'</span>';
+ $('#fuentes').innerHTML=cur.fuentes.map(function(f){return '<div class="callout neu" data-f="'+f.id+'" tabindex="0" role="button" style="cursor:pointer"><b>'+f.id+' · '+esc(f.tit)+'</b><br>'+esc(f.texto)+'</div>'}).join('');
+ C9.$$('#fuentes [data-f]').forEach(function(d){d.addEventListener('click',function(){hl([d.getAttribute('data-f')])});d.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){hl([d.getAttribute('data-f')]);e.preventDefault()}})});
+ $('#prompt').value=cur.prompt;$('#n-h').value=cur.herramienta;$('#n-f').value=cur.finalidad;
+ $('#revbody').innerHTML='<p class="sub">Genere el borrador para empezar la revisión.</p>';$('#fin').hidden=true;$('#gen').disabled=false;$('#final').innerHTML='';
+ C9.$$('.ck').forEach(function(c){c.checked=false})}
+function hl(ids){C9.$$('#fuentes [data-f]').forEach(function(d){var on=ids.indexOf(d.getAttribute('data-f'))>=0;d.style.outline=on?'3px solid var(--teal2)':'none';d.style.background=on?'var(--hl)':''})}
+function gen(){generated=true;$('#gen').disabled=true;$('#fin').hidden=false;render()}
+function stat(i){return dec[i]||''}
+function render(){var h='<p class="sub">Para cada afirmación: compárela con su fuente y decida. El asistente simulado puede incluir datos que no están en las fuentes.</p>';
+ cur.borrador.forEach(function(c,i){var d=stat(i),flag='';
+  if(d==='ok'&&c.kind!=='ok')flag='<div class="callout bad">Aceptada sin respaldo: '+esc(c.why)+'</div>';
+  if(d==='fix'&&c.kind==='fixable')flag='<div class="callout ok">Corregida con la fuente: '+esc(c.fix)+'</div>';
+  h+='<div class="card" style="margin:8px 0;padding:10px" data-i="'+i+'"><div class="row" style="align-items:start"><div style="flex:1;min-width:220px"><span class="sr">Afirmación '+(i+1)+'</span>'+(d==='del'?'<s>'+esc(c.t)+'</s>':esc(c.t))+'<br><span class="src">Fuentes citadas: '+(c.src.length?c.src.map(function(s){return '<button class="chip neu" data-s="'+s+'" title="Resaltar '+s+'">'+s+'</button>'}).join(''):'<span class="chip bad">ninguna</span>')+'</span></div>'+
+  '<div><label class="sr" for="d'+i+'">Decisión</label><select id="d'+i+'" data-i="'+i+'" title="Decisión de la persona revisora"><option value="">Sin decidir</option><option value="ok"'+(d==='ok'?' selected':'')+'>Verificada contra la fuente</option><option value="fix"'+(d==='fix'?' selected':'')+(c.kind==='fixable'?'':' disabled')+'>Corregir con la fuente</option><option value="del"'+(d==='del'?' selected':'')+'>Eliminar</option></select></div></div>'+flag+'</div>'});
+ h+='<h3>Borrador revisado</h3><div class="callout neu" id="prev"></div>';$('#revbody').innerHTML=h;
+ C9.$$('#revbody select').forEach(function(s){s.addEventListener('change',function(){dec[+s.getAttribute('data-i')]=s.value;approved=null;$('#final').innerHTML='';render()});});
+ C9.$$('#revbody [data-s]').forEach(function(b){b.addEventListener('click',function(){hl([b.getAttribute('data-s')])})});
+ var txt=[];cur.borrador.forEach(function(c,i){var d=stat(i);if(d==='ok')txt.push(c.t);else if(d==='fix')txt.push(c.fix)});
+ $('#prev').innerHTML=txt.length?txt.map(esc).join('<br>'):'Aún no hay afirmaciones aceptadas.';gate()}
+function gate(){var n=cur.borrador.length,pend=0,bad=0;cur.borrador.forEach(function(c,i){var d=stat(i);if(!d)pend++;if(d==='ok'&&c.kind!=='ok')bad++});
+ var ck=C9.$$('.ck').every(function(c){return c.checked}),note=['n-h','n-m','n-p','n-f','n-d'].every(function(i){return $('#'+i).value.trim()});
+ var msgs=[];if(pend)msgs.push(pend+' afirmación(es) sin decidir');if(bad)msgs.push(bad+' aceptada(s) sin respaldo en la fuente');if(!ck)msgs.push('faltan las tres confirmaciones de la persona revisora');if(!note)msgs.push('nota de transparencia incompleta (modelo y proveedor: escríbalos o anote «no consta»)');
+ var g=$('#gate');if(msgs.length){g.className='callout bad';g.innerHTML='<b>Aprobación bloqueada:</b> '+msgs.join('; ')+'.'}else{g.className='callout ok';g.innerHTML='<b>Listo para aprobar.</b> La aprobación queda registrada aquí; la app no envía ni firma nada.'}
+ $('#ok').disabled=!!msgs.length;$('#dl').disabled=!approved}
+['n-h','n-m','n-p','n-f','n-d'].forEach(function(i){$('#'+i).addEventListener('input',function(){if(generated)gate()})});
+C9.$$('.ck').forEach(function(c){c.addEventListener('change',function(){if(generated)gate()})});
+$('#ok').addEventListener('click',function(){var probl=cur.borrador.filter(function(c){return c.kind!=='ok'}).length;
+ approved={app:'borrador-revision-copilot',caso:cur.caso,rotulo:cur.rotulo,herramienta:$('#n-h').value,modelo:$('#n-m').value,proveedor:$('#n-p').value,finalidad:$('#n-f').value,fecha:$('#n-d').value,
+  afirmaciones:cur.borrador.map(function(c,i){return {texto:c.t,fuentes:c.src,tipo:c.kind==='ok'?'con respaldo':'problemática',decision:{ok:'verificada',fix:'corregida',del:'eliminada'}[stat(i)],texto_final:stat(i)==='ok'?c.t:stat(i)==='fix'?c.fix:null}}),
+  origen:cur.origen,aviso:'Material de formación; simulación sin modelo real; no es criterio legal vinculante.'};
+ $('#final').innerHTML='<div class="callout ok"><b>Borrador aprobado por revisión humana.</b> El borrador simulado tenía '+probl+' afirmación(es) problemática(s) y todas quedaron corregidas o eliminadas antes de aprobar. Nada se envió.</div>';$('#dl').disabled=false});
+$('#dl').addEventListener('click',function(){if(approved)C9.download('bitacora-revision-'+cur.caso+'.json',approved)});
+$('#gen').addEventListener('click',gen);$('#sc').addEventListener('change',load);load();})();
+</script></body></html>

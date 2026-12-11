@@ -1,0 +1,50 @@
+[
+ {
+  "pieza": "Bucle y modelo",
+  "sitio": "Studio: modelos predeterminados, personalizados y más de 11 000 vía Azure AI Foundry",
+  "pregunta": "¿Qué modelo usa y quién puede cambiarlo?",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 9"
+  ]
+ },
+ {
+  "pieza": "Herramientas y conectores",
+  "sitio": "Studio: más de 1 500 conectores y servidores MCP; Chat: más de 100 conectores de búsqueda",
+  "pregunta": "¿A qué sistemas llega el agente?",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 9"
+  ]
+ },
+ {
+  "pieza": "Contexto y memoria",
+  "sitio": "Work IQ; Memoria de Copilot; instrucciones personalizadas",
+  "pregunta": "¿Qué recuerda y de quién son esos datos?",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 9"
+  ]
+ },
+ {
+  "pieza": "Permisos y aprobaciones",
+  "sitio": "Entra ID, acceso condicional; aprobaciones en ALM; aprobación antes de publicar (Agent 365)",
+  "pregunta": "¿Quién aprueba qué acción?",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 9"
+  ]
+ },
+ {
+  "pieza": "Entorno de ejecución",
+  "sitio": "Nube de Microsoft; grupos de entornos; Copilot Managed Runtime",
+  "pregunta": "¿Dónde corre y qué lo aísla?",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 9"
+  ]
+ },
+ {
+  "pieza": "Registro de actividad",
+  "sitio": "Purview (auditoría); inventario de agentes (Agent 365)",
+  "pregunta": "¿Qué queda registrado y cuánto se conserva?",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 9"
+  ]
+ }
+]

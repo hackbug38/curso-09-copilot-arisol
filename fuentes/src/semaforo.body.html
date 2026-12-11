@@ -1,0 +1,35 @@
+<div class="tabs" role="tablist" id="tabs" aria-label="Secciones">
+ <button role="tab" id="t-sem" data-tab="sem" aria-controls="p-sem" title="Clasificar un caso o un uso">1 · Semáforo</button>
+ <button role="tab" id="t-bp" data-tab="bp" aria-controls="p-bp" title="Blueprint del agente con controles humanos">2 · Blueprint del agente</button>
+ <button role="tab" id="t-au" data-tab="au" aria-controls="p-au" title="Revisar el blueprint de otro grupo con seis preguntas">4 · Ronda de auditoría</button>
+ <button role="tab" id="t-ct" data-tab="ct" aria-controls="p-ct" title="Controles del curso frente a lo que dice el sitio">3 · Controles y Costa Rica</button>
+</div>
+<section id="p-sem" role="tabpanel" aria-labelledby="t-sem">
+ <div class="grid g2">
+  <div class="card"><h2>Caso o uso a clasificar</h2>
+   <label for="it">Elija un caso del inventario o un uso del sitio</label><br><select id="it" style="width:100%"></select>
+   <div id="itinfo" style="margin-top:8px"></div>
+   <h3 style="margin-top:12px">Responda las seis preguntas (sin ver la propuesta)</h3><div id="qs"></div></div>
+  <div class="card" id="res" aria-live="polite"></div>
+ </div>
+</section>
+<section id="p-bp" role="tabpanel" aria-labelledby="t-bp" hidden>
+ <div class="card"><h2>Blueprint del agente con controles humanos</h2><div id="bpmsg"></div>
+  <style>#bpt:not(.show) .prop{display:none}</style><p class="row"><button id="bpprop" disabled title="Se activa cuando todos los campos tienen una decisión de su grupo">Ver propuesta del curso</button></p>
+  <div class="tw"><table id="bpt"><thead><tr><th>Campo</th><th>Qué dice el sitio de Microsoft</th><th>Decisión del grupo</th><th class="prop">Propuesta del curso (derivada)</th></tr></thead><tbody></tbody></table></div>
+  <h3 style="margin-top:10px">Reglas del curso que debe cumplir</h3><div id="rules"></div>
+  <div id="bpgate" class="callout"></div>
+  <p class="row"><button class="pri" id="bpdl" disabled title="Descarga el blueprint como JSON">Descargar blueprint (JSON)</button></p></div>
+</section>
+<section id="p-au" role="tabpanel" aria-labelledby="t-au" hidden>
+ <div class="card"><h2>Ronda de auditoría: revise el blueprint de otro grupo</h2>
+  <p class="sub">Intercambien el JSON descargado en la pestaña 2. Quien revisa contesta seis preguntas y deja una objeción concreta. Criterio del curso (reglas 3 a 7), no una auditoría formal.</p>
+  <p class="row"><label for="audfile">Cargar el JSON de otro grupo</label> <input type="file" id="audfile" accept=".json,application/json"> <button id="audme" title="Usa el blueprint que escribió en este navegador">Usar mi blueprint (ensayo)</button></p>
+  <div id="audbox"></div>
+  <p class="row"><button class="pri" id="auddl" disabled title="Se activa con las seis respuestas y la objeción">Descargar auditoría (JSON)</button></p></div>
+</section>
+<section id="p-ct" role="tabpanel" aria-labelledby="t-ct" hidden>
+ <div class="card"><h2>Mapa de controles: curso, sitio y Costa Rica</h2><p class="sub">Cruce hecho por el docente (derivado). Amarillo: hay declaración del fabricante pero falta verificar. Rojo: el sitio no responde o no lo cubre.</p>
+  <div class="tw"><table id="ctt"><thead><tr><th>Control del curso</th><th>Qué dice el sitio</th><th>Referencia en Costa Rica (Project)</th><th>Estado</th></tr></thead><tbody></tbody></table></div>
+  <p class="src">Citas normativas tomadas de Curso9-Normativa-verificada-SINALEVI.md (27 nov 2026); el docente las confirma con fuente y página antes de impartir. Circular 031-2026: referencia sectorial, no vinculante para ESPH ni BCCR; no menciona Copilot.</p></div>
+</section>

@@ -1,0 +1,24 @@
+<div class="card">
+ <div class="row">
+  <div><label for="sc">Caso sintético del curso</label><br><select id="sc" title="Elija el caso; los tres son sintéticos"></select></div>
+  <div id="meta" class="src" style="flex:1"></div>
+ </div>
+</div>
+<div class="grid g2" style="margin-top:14px">
+ <div class="card"><h2>1 · Fuentes (lo único que Copilot puede usar)</h2><p class="sub">Haga clic en una fuente para resaltarla.</p><div id="fuentes"></div>
+  <h3 style="margin-top:10px">Indicación al asistente</h3><textarea id="prompt" readonly aria-label="Indicación"></textarea>
+  <p class="row" style="margin-top:8px"><button class="pri" id="gen" title="Genera un borrador simulado con una regla fija; no usa ningún modelo">Generar borrador (simulado)</button></p></div>
+ <div class="card" id="rev"><h2>2 · Revisión afirmación por afirmación</h2><div id="revbody"><p class="sub">Genere el borrador para empezar la revisión.</p></div></div>
+</div>
+<div class="card" style="margin-top:14px" id="fin" hidden>
+ <h2>3 · Nota de transparencia y aprobación humana</h2>
+ <p class="sub">Campos inspirados en la Circular 031-2026 del Poder Judicial, punto 3.9 (herramienta, modelo, proveedor, fecha y finalidad). Es una referencia sectorial, no vinculante para ESPH ni BCCR.</p>
+ <div class="grid g2" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+  <div><label for="n-h">Herramienta</label><br><input type="text" id="n-h" style="width:100%"><br><label for="n-m">Modelo</label><br><input type="text" id="n-m" style="width:100%" placeholder="no consta (vacío: confirmar en la herramienta real)"><br><label for="n-p">Proveedor</label><br><input type="text" id="n-p" style="width:100%" placeholder="proveedor de la herramienta real"></div>
+  <div><label for="n-f">Finalidad</label><br><input type="text" id="n-f" style="width:100%"><br><label for="n-d">Fecha</label><br><input type="date" id="n-d"><br>
+  <label><input type="checkbox" class="ck"> Leí el borrador completo</label><br><label><input type="checkbox" class="ck"> Verifiqué cada dato contra la fuente original</label><br><label><input type="checkbox" class="ck"> Asumo la responsabilidad final; el borrador no se envía sin mi firma</label></div>
+ </div>
+ <div id="gate" class="callout"></div>
+ <p class="row"><button class="pri" id="ok" disabled title="Registra la aprobación en esta página; no envía nada">Aprobar borrador (no envía nada)</button><button id="dl" disabled title="Descarga la bitácora de revisión">Descargar bitácora (JSON)</button></p>
+ <div id="final"></div>
+</div>

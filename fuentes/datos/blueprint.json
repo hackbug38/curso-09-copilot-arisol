@@ -1,0 +1,74 @@
+[
+ {
+  "campo": "Objetivo y caso",
+  "sitio": "—",
+  "decision": "Caso R/S, rotulado real o sintético",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 37"
+  ]
+ },
+ {
+  "campo": "Herramienta",
+  "sitio": "Agent Builder (sencillos) o Copilot Studio (control)",
+  "decision": "¿Cuál y por qué?",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 37"
+  ]
+ },
+ {
+  "campo": "Entorno",
+  "sitio": "Grupos de entornos; aísla experimentales de producción",
+  "decision": "Entorno de prueba; sin sistemas reales",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 37"
+  ]
+ },
+ {
+  "campo": "Conectores y fuentes",
+  "sitio": "Más de 1 500 conectores; fundamentar en datos",
+  "decision": "Solo fuente autorizada; sin conectores extra",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 37"
+  ]
+ },
+ {
+  "campo": "Permisos",
+  "sitio": "Entra ID, privilegios mínimos, acceso condicional",
+  "decision": "Mínimos; sin correo ni calendario reales",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 37"
+  ]
+ },
+ {
+  "campo": "Aprobaciones",
+  "sitio": "Aprobaciones en ALM; antes de publicar (Agent 365)",
+  "decision": "Humana antes de cualquier salida",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 37"
+  ]
+ },
+ {
+  "campo": "Registro",
+  "sitio": "Auditoría en Purview; inventario en Agent 365",
+  "decision": "Activado; ¿cuánto se conserva? (vacío)",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 37"
+  ]
+ },
+ {
+  "campo": "Cambios al agente",
+  "sitio": "No consta en la lectura (resumida): vacío",
+  "decision": "Quién edita instrucciones, fuentes, herramientas y permisos; versión y prueba antes de publicar",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 37 (fila añadida en v2)"
+  ]
+ },
+ {
+  "campo": "Criterios de suspensión",
+  "sitio": "Reglas para bloquear agentes inactivos o sin propietario",
+  "decision": "Umbrales de fallo y de privacidad",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 37"
+  ]
+ }
+]

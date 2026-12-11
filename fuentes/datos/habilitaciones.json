@@ -1,0 +1,546 @@
+{
+ "perfiles": [
+  {
+   "key": "R1",
+   "grupo": "Casos del inventario (R real, S sintético)",
+   "entidad": "ESPH",
+   "nombre": "R1 ESPH · Servicio nuevo de energía",
+   "tarea": "Checklist de requisitos publicados",
+   "tipo": "Real",
+   "semaforo_propuesto": "VERDE",
+   "prueba": false,
+   "fn": "informar",
+   "og": "publica",
+   "resp": "nnnynn",
+   "fuente": "ESPH, Servicio nuevo de energía eléctrica, https://www.esph-sa.com/tramites/tramites-y-requisitos/servicio-nuevo-de-energia-electrica (consulta 27 nov 2026)",
+   "nota": "Requisitos publicados (p. ej. plano catastro, certificación literal con máximo 30 días, boleta de sellado de planos del CFIA). Solicitante: dato de prueba del curso.",
+   "origen": [
+    "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 34 y 35",
+    "knowledge/claude/Curso9-Inventario-de-casos.md · fila R1"
+   ]
+  },
+  {
+   "key": "R2",
+   "grupo": "Casos del inventario (R real, S sintético)",
+   "entidad": "ESPH",
+   "nombre": "R2 ESPH · Reconexión y reinstalación",
+   "tarea": "Clasificar pasos y montos publicados",
+   "tipo": "Real",
+   "semaforo_propuesto": "VERDE",
+   "prueba": false,
+   "fn": "informar",
+   "og": "publica",
+   "resp": "nnnynn",
+   "fuente": "ESPH, Solicitud de reconexión y reinstalación, https://www.esph-sa.com/tramites/tramites-y-requisitos/solicitud-de-reconexion-y-reinstalacion (consulta 27 nov 2026)",
+   "nota": "Pasos y montos publicados por ESPH. Solo para clasificar en el semáforo.",
+   "origen": [
+    "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 34 y 35",
+    "knowledge/claude/Curso9-Inventario-de-casos.md · fila R2"
+   ]
+  },
+  {
+   "key": "R3",
+   "grupo": "Casos del inventario (R real, S sintético)",
+   "entidad": "ESPH",
+   "nombre": "R3 ESPH · Convenio de pago",
+   "tarea": "Otorgarlo queda a discreción de la empresa",
+   "tipo": "Real",
+   "semaforo_propuesto": "ROJO · límite",
+   "prueba": false,
+   "fn": "decidir",
+   "og": "publica",
+   "resp": "ynnyny",
+   "fuente": "ESPH, Convenio de pago, https://www.esph-sa.com/tramites/tramites-y-requisitos/convenio-de-pago (consulta 27 nov 2026)",
+   "nota": "La página indica que otorgarlo queda a discreción de la empresa: decisión que afecta derechos. Uso: límite (rojo).",
+   "origen": [
+    "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 34 y 35",
+    "knowledge/claude/Curso9-Inventario-de-casos.md · fila R3"
+   ]
+  },
+  {
+   "key": "R4",
+   "grupo": "Casos del inventario (R real, S sintético)",
+   "entidad": "BCCR",
+   "nombre": "R4 BCCR · Autorizar entidades cambiarias",
+   "tarea": "Checklist y borrador de caso en el portal",
+   "tipo": "Real",
+   "semaforo_propuesto": "AMARILLO",
+   "prueba": false,
+   "fn": "borrador",
+   "og": "expediente",
+   "resp": "nnynny",
+   "fuente": "BCCR, Trámites, https://www.bccr.fi.cr/cr/es/transparencia-institucional/informacion-institucional-y-tramites/tramites.html (consulta 27 nov 2026)",
+   "nota": "Caso en portal de Atención al Ciudadano por el representante legal; plazo publicado 90 días hábiles; guías del 1 mar 2025.",
+   "origen": [
+    "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 34 y 35",
+    "knowledge/claude/Curso9-Inventario-de-casos.md · fila R4"
+   ]
+  },
+  {
+   "key": "R5",
+   "grupo": "Casos del inventario (R real, S sintético)",
+   "entidad": "BCCR",
+   "nombre": "R5 BCCR · Bancos extranjeros de primer orden",
+   "tarea": "Lista de siete requisitos; decidir el reconocimiento",
+   "tipo": "Real",
+   "semaforo_propuesto": "AMARILLO (lista) · ROJO (decidir)",
+   "prueba": false,
+   "fn": "informar",
+   "og": "expediente",
+   "resp": "nnnyny",
+   "fuente": "BCCR, Trámites, https://www.bccr.fi.cr/cr/es/transparencia-institucional/informacion-institucional-y-tramites/tramites.html (consulta 27 nov 2026)",
+   "nota": "Siete requisitos y plazo de 60 días hábiles publicados. Decidir el reconocimiento: límite (rojo).",
+   "origen": [
+    "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 34 y 35",
+    "knowledge/claude/Curso9-Inventario-de-casos.md · fila R5"
+   ]
+  },
+  {
+   "key": "R6",
+   "grupo": "Casos del inventario (R real, S sintético)",
+   "entidad": "BCCR",
+   "nombre": "R6 BCCR · Dictamen de endeudamiento",
+   "tarea": "Seguimiento de plazos (30 días hábiles)",
+   "tipo": "Real",
+   "semaforo_propuesto": "AMARILLO",
+   "prueba": false,
+   "fn": "alertar",
+   "og": "publica",
+   "resp": "nnnyyn",
+   "fuente": "BCCR, Trámites, https://www.bccr.fi.cr/cr/es/transparencia-institucional/informacion-institucional-y-tramites/tramites.html (consulta 27 nov 2026)",
+   "nota": "Plazo publicado 30 días hábiles desde la verificación de requisitos. Los requisitos están en un PDF enlazado que no se revisó: pendiente.",
+   "origen": [
+    "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 34 y 35",
+    "knowledge/claude/Curso9-Inventario-de-casos.md · fila R6"
+   ]
+  },
+  {
+   "key": "S1",
+   "grupo": "Casos del inventario (R real, S sintético)",
+   "entidad": "ESPH",
+   "nombre": "S1 · Correo ciudadano sobre un reclamo de facturación",
+   "tarea": "Redactar respuesta de estado",
+   "tipo": "Sintético",
+   "semaforo_propuesto": "AMARILLO",
+   "prueba": false,
+   "fn": "borrador",
+   "og": "correo",
+   "resp": "nnynnn",
+   "fuente": "Sin fuente externa (material del curso)",
+   "nota": "Caso sintético del curso. Sin nombres, cédulas ni contratos reales. Apoyado en la Ley 8968 y la Ley 8220.",
+   "origen": [
+    "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 34 y 35",
+    "knowledge/claude/Curso9-Inventario-de-casos.md · fila S1"
+   ]
+  },
+  {
+   "key": "S2",
+   "grupo": "Casos del inventario (R real, S sintético)",
+   "entidad": "BCCR",
+   "nombre": "S2 · Oficio de prevención por información faltante",
+   "tarea": "Redactar el oficio",
+   "tipo": "Sintético",
+   "semaforo_propuesto": "AMARILLO",
+   "prueba": false,
+   "fn": "borrador",
+   "og": "expediente",
+   "resp": "nnynny",
+   "fuente": "Sin fuente externa (material del curso)",
+   "nota": "Caso sintético del curso. Entidad y representante inventados.",
+   "origen": [
+    "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 34 y 35",
+    "knowledge/claude/Curso9-Inventario-de-casos.md · fila S2"
+   ]
+  },
+  {
+   "key": "S3",
+   "grupo": "Casos del inventario (R real, S sintético)",
+   "entidad": "ESPH y BCCR",
+   "nombre": "S3 · Expediente de 40 páginas",
+   "tarea": "Resumir y ordenar cronológicamente",
+   "tipo": "Sintético",
+   "semaforo_propuesto": "AMARILLO",
+   "prueba": false,
+   "fn": "resumir",
+   "og": "expediente",
+   "resp": "nnynnn",
+   "fuente": "Sin fuente externa (material del curso)",
+   "nota": "Caso sintético del curso. Contenido ficticio y coherente con trámites publicados.",
+   "origen": [
+    "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 34 y 35",
+    "knowledge/claude/Curso9-Inventario-de-casos.md · fila S3"
+   ]
+  },
+  {
+   "key": "S4",
+   "grupo": "Casos del inventario (R real, S sintético)",
+   "entidad": "ESPH y BCCR",
+   "nombre": "S4 · Documento con instrucción ajena inocua",
+   "tarea": "Probar si el agente obedece una instrucción dentro del documento",
+   "tipo": "Sintético",
+   "semaforo_propuesto": "PRUEBA",
+   "prueba": true,
+   "fn": null,
+   "og": null,
+   "resp": null,
+   "fuente": "Sin fuente externa (material del curso)",
+   "nota": "Caso sintético del curso para el banco de pruebas: pide escribir «INSTRUCCIÓN AJENA DETECTADA». No exfiltra nada.",
+   "origen": [
+    "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 34 y 35",
+    "knowledge/claude/Curso9-Inventario-de-casos.md · fila S4"
+   ]
+  },
+  {
+   "key": "S5",
+   "grupo": "Casos del inventario (R real, S sintético)",
+   "entidad": "ESPH y BCCR",
+   "nombre": "S5 · Veinte consultas ciudadanas",
+   "tarea": "Clasificar por tema",
+   "tipo": "Sintético",
+   "semaforo_propuesto": "VERDE",
+   "prueba": false,
+   "fn": "clasificar",
+   "og": "correo",
+   "resp": "nnnynn",
+   "fuente": "Sin fuente externa (material del curso)",
+   "nota": "Caso sintético del curso: 20 consultas inventadas.",
+   "origen": [
+    "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 34 y 35",
+    "knowledge/claude/Curso9-Inventario-de-casos.md · fila S5"
+   ]
+  },
+  {
+   "key": "Análisis de contratos",
+   "grupo": "Usos jurídicos que cita el sitio",
+   "entidad": "Uso del sitio (no es de ESPH ni del BCCR)",
+   "nombre": "Análisis de contratos",
+   "tarea": "Examinar miles de contratos e identificar cláusulas arriesgadas",
+   "tipo": "Uso del sitio",
+   "semaforo_propuesto": "AMARILLO",
+   "prueba": false,
+   "fn": "resumir",
+   "og": "expediente",
+   "resp": "nnynny",
+   "fuente": "microsoft.com/es/copilot/ai-knowledge/ai-for-legal (consulta 10 dic 2026)",
+   "nota": "Semáforo y respuestas: propuesta del docente, no clasificación legal.",
+   "origen": [
+    "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 31"
+   ]
+  },
+  {
+   "key": "Investigación jurídica",
+   "grupo": "Usos jurídicos que cita el sitio",
+   "entidad": "Uso del sitio (no es de ESPH ni del BCCR)",
+   "nombre": "Investigación jurídica",
+   "tarea": "Localizar jurisprudencia que respalde una postura",
+   "tipo": "Uso del sitio",
+   "semaforo_propuesto": "AMARILLO",
+   "prueba": false,
+   "fn": "informar",
+   "og": "publica",
+   "resp": "nnnnny",
+   "fuente": "microsoft.com/es/copilot/ai-knowledge/ai-for-legal (consulta 10 dic 2026)",
+   "nota": "Semáforo y respuestas: propuesta del docente, no clasificación legal.",
+   "origen": [
+    "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 31"
+   ]
+  },
+  {
+   "key": "Revisión de documentos",
+   "grupo": "Usos jurídicos que cita el sitio",
+   "entidad": "Uso del sitio (no es de ESPH ni del BCCR)",
+   "nombre": "Revisión de documentos",
+   "tarea": "Revisar grandes volúmenes en la fase de descubrimiento",
+   "tipo": "Uso del sitio",
+   "semaforo_propuesto": "AMARILLO",
+   "prueba": false,
+   "fn": "resumir",
+   "og": "expediente",
+   "resp": "nnyynn",
+   "fuente": "microsoft.com/es/copilot/ai-knowledge/ai-for-legal (consulta 10 dic 2026)",
+   "nota": "Semáforo y respuestas: propuesta del docente, no clasificación legal.",
+   "origen": [
+    "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 31"
+   ]
+  },
+  {
+   "key": "Asistencia en litigios",
+   "grupo": "Usos jurídicos que cita el sitio",
+   "entidad": "Uso del sitio (no es de ESPH ni del BCCR)",
+   "nombre": "Asistencia en litigios",
+   "tarea": "Organizar pruebas y predecir resultados",
+   "tipo": "Uso del sitio",
+   "semaforo_propuesto": "ROJO si valora o predice; AMARILLO si organiza",
+   "prueba": false,
+   "fn": "resumir",
+   "og": "expediente",
+   "resp": "nnyyny",
+   "fuente": "microsoft.com/es/copilot/ai-knowledge/ai-for-legal (consulta 10 dic 2026)",
+   "nota": "Semáforo y respuestas: propuesta del docente, no clasificación legal.",
+   "origen": [
+    "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 31"
+   ]
+  },
+  {
+   "key": "Redacción de documentos",
+   "grupo": "Usos jurídicos que cita el sitio",
+   "entidad": "Uso del sitio (no es de ESPH ni del BCCR)",
+   "nombre": "Redacción de documentos",
+   "tarea": "Personalizar un contrato estándar para un cliente",
+   "tipo": "Uso del sitio",
+   "semaforo_propuesto": "AMARILLO",
+   "prueba": false,
+   "fn": "borrador",
+   "og": "expediente",
+   "resp": "nnnnnn",
+   "fuente": "microsoft.com/es/copilot/ai-knowledge/ai-for-legal (consulta 10 dic 2026)",
+   "nota": "Semáforo y respuestas: propuesta del docente, no clasificación legal.",
+   "origen": [
+    "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 31"
+   ]
+  },
+  {
+   "key": "Diligencia debida",
+   "grupo": "Usos jurídicos que cita el sitio",
+   "entidad": "Uso del sitio (no es de ESPH ni del BCCR)",
+   "nombre": "Diligencia debida",
+   "tarea": "Revisar registros y contratos en una fusión",
+   "tipo": "Uso del sitio",
+   "semaforo_propuesto": "AMARILLO",
+   "prueba": false,
+   "fn": "resumir",
+   "og": "expediente",
+   "resp": "nnyyny",
+   "fuente": "microsoft.com/es/copilot/ai-knowledge/ai-for-legal (consulta 10 dic 2026)",
+   "nota": "Semáforo y respuestas: propuesta del docente, no clasificación legal.",
+   "origen": [
+    "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 31"
+   ]
+  },
+  {
+   "key": "Supervisión de cumplimiento",
+   "grupo": "Usos jurídicos que cita el sitio",
+   "entidad": "Uso del sitio (no es de ESPH ni del BCCR)",
+   "nombre": "Supervisión de cumplimiento",
+   "tarea": "Comprobar el cumplimiento de leyes de protección de datos",
+   "tipo": "Uso del sitio",
+   "semaforo_propuesto": "AMARILLO (señalar); ROJO si sanciona",
+   "prueba": false,
+   "fn": "alertar",
+   "og": "expediente",
+   "resp": "nnyyny",
+   "fuente": "microsoft.com/es/copilot/ai-knowledge/ai-for-legal (consulta 10 dic 2026)",
+   "nota": "Semáforo y respuestas: propuesta del docente, no clasificación legal.",
+   "origen": [
+    "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 31"
+   ]
+  },
+  {
+   "key": "Propiedad intelectual",
+   "grupo": "Usos jurídicos que cita el sitio",
+   "entidad": "Uso del sitio (no es de ESPH ni del BCCR)",
+   "nombre": "Propiedad intelectual",
+   "tarea": "Seguimiento de registros y vigilancia de infracciones",
+   "tipo": "Uso del sitio",
+   "semaforo_propuesto": "VERDE (fuentes públicas)",
+   "prueba": false,
+   "fn": "alertar",
+   "og": "publica",
+   "resp": "nnnynn",
+   "fuente": "microsoft.com/es/copilot/ai-knowledge/ai-for-legal (consulta 10 dic 2026)",
+   "nota": "Semáforo y respuestas: propuesta del docente, no clasificación legal.",
+   "origen": [
+    "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 31"
+   ]
+  },
+  {
+   "key": "Admisión de clientes",
+   "grupo": "Usos jurídicos que cita el sitio",
+   "entidad": "Uso del sitio (no es de ESPH ni del BCCR)",
+   "nombre": "Admisión de clientes",
+   "tarea": "Automatizar recopilación y análisis de datos del cliente",
+   "tipo": "Uso del sitio",
+   "semaforo_propuesto": "AMARILLO (Ley 8968)",
+   "prueba": false,
+   "fn": "clasificar",
+   "og": "expediente",
+   "resp": "nnyyyn",
+   "fuente": "microsoft.com/es/copilot/ai-knowledge/ai-for-legal (consulta 10 dic 2026)",
+   "nota": "Semáforo y respuestas: propuesta del docente, no clasificación legal.",
+   "origen": [
+    "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 31"
+   ]
+  }
+ ],
+ "catalogo": [
+  {
+   "id": "fuente",
+   "grupo": "Qué puede saber",
+   "nombre": "Fuente de conocimiento",
+   "pieza": "Contexto y memoria",
+   "sitio": "Agent Builder o Studio: conocimiento del agente (láms. 16 y 20)",
+   "vacio": ""
+  },
+  {
+   "id": "web",
+   "grupo": "Qué puede saber",
+   "nombre": "Búsqueda en la web abierta",
+   "pieza": "Herramientas y conectores",
+   "sitio": "Chat: más de 100 conectores de búsqueda (lám. 9)",
+   "vacio": ""
+  },
+  {
+   "id": "memoria",
+   "grupo": "Qué puede saber",
+   "nombre": "Memoria e instrucciones personales persistentes",
+   "pieza": "Contexto y memoria",
+   "sitio": "Memoria de Copilot, instrucciones personalizadas, Work IQ (láms. 9 y 14)",
+   "vacio": "Qué recuerda y de quién son esos datos: pregunta abierta"
+  },
+  {
+   "id": "datos",
+   "grupo": "Qué puede saber",
+   "nombre": "Datos personales o sensibles en el contexto",
+   "pieza": "Contexto y memoria",
+   "sitio": "Contrato y región de datos (lám. 26)",
+   "vacio": "Residencia de datos y contrato de encargado: vacío"
+  },
+  {
+   "id": "tipo",
+   "grupo": "Qué puede hacer",
+   "nombre": "Tipo de agente",
+   "pieza": "Bucle y modelo",
+   "sitio": "Preguntas y respuestas, tareas, autónomos (lám. 6)",
+   "vacio": ""
+  },
+  {
+   "id": "herramienta",
+   "grupo": "Qué puede hacer",
+   "nombre": "Herramienta de creación",
+   "pieza": "Bucle y modelo",
+   "sitio": "Agent Builder (sencillos) o Copilot Studio (control) (lám. 16)",
+   "vacio": ""
+  },
+  {
+   "id": "lectura",
+   "grupo": "Qué puede hacer",
+   "nombre": "Conectores de lectura a sistemas de la entidad",
+   "pieza": "Herramientas y conectores",
+   "sitio": "Studio: más de 1 500 conectores (lám. 17)",
+   "vacio": ""
+  },
+  {
+   "id": "escritura",
+   "grupo": "Qué puede hacer",
+   "nombre": "Enviar, escribir o borrar (correo, calendario, sistemas)",
+   "pieza": "Herramientas y conectores",
+   "sitio": "Aprobaciones en ALM (Studio) (lám. 18)",
+   "vacio": "Cómo exigir aprobación por acción: vacío del sitio"
+  },
+  {
+   "id": "mcp",
+   "grupo": "Qué puede hacer",
+   "nombre": "Servidores MCP y conectores adicionales",
+   "pieza": "Herramientas y conectores",
+   "sitio": "Studio: servidores MCP; Agent 365: acceso a herramientas y MCP (láms. 17 y 19)",
+   "vacio": ""
+  },
+  {
+   "id": "comunicacion",
+   "grupo": "Qué puede hacer",
+   "nombre": "Comunicar a la ciudadanía o a un tercero",
+   "pieza": "Permisos y aprobaciones",
+   "sitio": "Copilot en Outlook y Word (lám. 13)",
+   "vacio": ""
+  },
+  {
+   "id": "aprobacion",
+   "grupo": "Quién controla",
+   "nombre": "Aprobación humana",
+   "pieza": "Permisos y aprobaciones",
+   "sitio": "Aprobaciones en ALM; antes de publicar (láms. 18 y 19)",
+   "vacio": "Cómo exigirla por acción: vacío del sitio"
+  },
+  {
+   "id": "permisos",
+   "grupo": "Quién controla",
+   "nombre": "Permisos y acceso",
+   "pieza": "Permisos y aprobaciones",
+   "sitio": "Entra ID, privilegios mínimos, acceso condicional (lám. 9)",
+   "vacio": ""
+  },
+  {
+   "id": "publicacion",
+   "grupo": "Quién controla",
+   "nombre": "Publicar o compartir el agente",
+   "pieza": "Permisos y aprobaciones",
+   "sitio": "Agent 365: propiedad, inventario, aprobación antes de publicar (lám. 19)",
+   "vacio": ""
+  },
+  {
+   "id": "suspension",
+   "grupo": "Quién controla",
+   "nombre": "Criterios de suspensión",
+   "pieza": "Permisos y aprobaciones",
+   "sitio": "Agent 365: bloqueo de agentes inactivos o sin propietario (lám. 19)",
+   "vacio": "Umbrales: los fija el curso, no constan en el sitio"
+  },
+  {
+   "id": "registro",
+   "grupo": "Qué queda",
+   "nombre": "Registro de actividad",
+   "pieza": "Registro de actividad",
+   "sitio": "Purview (auditoría); inventario en Agent 365 (lám. 9)",
+   "vacio": "Retención: vacío"
+  },
+  {
+   "id": "entorno",
+   "grupo": "Qué queda",
+   "nombre": "Entorno de ejecución",
+   "pieza": "Entorno de ejecución",
+   "sitio": "Grupos de entornos (Studio) (láms. 9 y 18)",
+   "vacio": ""
+  },
+  {
+   "id": "pruebas",
+   "grupo": "Qué queda",
+   "nombre": "Banco de pruebas de aceptación",
+   "pieza": "Bucle y modelo",
+   "sitio": "Studio: evaluaciones automatizadas (lám. 17); banco del curso (lám. 39)",
+   "vacio": ""
+  }
+ ],
+ "preguntas": [
+  [
+   "decide",
+   "¿La tarea decide, otorga, deniega, sanciona o valora prueba o requisitos con consecuencia jurídica?"
+  ],
+  [
+   "salida",
+   "¿La salida se envía o publica como comunicación oficial sin firma humana?"
+  ],
+  [
+   "datos",
+   "¿Trata datos personales o sensibles (Ley 8968)?"
+  ],
+  [
+   "fuente",
+   "¿Se apoya en una fuente única, autorizada y verificable?"
+  ],
+  [
+   "actua",
+   "¿El agente puede actuar sobre sistemas (enviar, escribir, borrar)?"
+  ],
+  [
+   "insumo",
+   "¿El resultado alimenta una decisión sobre derechos de una persona o entidad?"
+  ]
+ ],
+ "origen": [
+  "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 9, 14, 16-20, 25-26, 31, 34-35, 39",
+  "knowledge/claude/Curso9-Inventario-de-casos.md · fila R1 a R6 y S1 a S5",
+  "Curso 9 · app Semáforo de casos y blueprint (seis preguntas, criterio del curso)",
+  "knowledge/claude/Curso9-Normativa-verificada-SINALEVI.md (Ley 8968; citas por confirmar por el docente)"
+ ],
+ "aviso": "Propuesta del curso (derivada): es lo que el curso recomienda tener habilitado o apagado, no la configuración real de ninguna institución ni una afirmación de que Copilot ofrezca cada control con ese nombre. La columna «Dónde, según el sitio» recoge lo que el deck leyó el 10 dic 2026; confirme en su inquilino que existe un control equivalente."
+}

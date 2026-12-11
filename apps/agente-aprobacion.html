@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agente con compuerta de aprobación · Copilot (curso 9)</title><meta name="color-scheme" content="light dark">
+<script>(function(){try{var t=localStorage.getItem('c9-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
+<style>:root{--ink:#13262c;--muted:#566a70;--paper:#f3f6f6;--card:#fff;--line:#d3dde0;--teal:#154853;--teal2:#2a7a8c;--tealbg:#e4eff1;--red:#c90014;--ok:#2e7d5b;--okbg:#e3f2ea;--warn:#8f5b00;--warnbg:#fbf1dc;--bad:#c90014;--badbg:#fbe8ea;--hl:#fff3b8;--shadow:0 1px 2px rgba(19,38,44,.08),0 4px 14px rgba(19,38,44,.06);--mono:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;--sans:"IBM Plex Sans","Segoe UI",system-ui,-apple-system,Calibri,Arial,sans-serif;--hdr:#154853}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#e6eff1;--muted:#9db1b7;--paper:#0f1c20;--card:#16282d;--line:#2b4249;--teal:#7fc4d2;--teal2:#58a9ba;--tealbg:#163640;--red:#ff6b7a;--ok:#5cc596;--okbg:#14352a;--warn:#e8b04e;--warnbg:#3a2f12;--bad:#ff6b7a;--badbg:#3b1a1f;--hl:#5a4a10;--shadow:none;--hdr:#154853;color-scheme:dark}}
+:root[data-theme="dark"]{--ink:#e6eff1;--muted:#9db1b7;--paper:#0f1c20;--card:#16282d;--line:#2b4249;--teal:#7fc4d2;--teal2:#58a9ba;--tealbg:#163640;--red:#ff6b7a;--ok:#5cc596;--okbg:#14352a;--warn:#e8b04e;--warnbg:#3a2f12;--bad:#ff6b7a;--badbg:#3b1a1f;--hl:#5a4a10;--shadow:none;--hdr:#154853;color-scheme:dark}
+*{box-sizing:border-box}html,body{margin:0}body{background:var(--paper);color:var(--ink);font:15px/1.5 var(--sans)}
+h1,h2,h3{text-wrap:balance;margin:0}h2{font-size:19px;color:var(--teal)}h3{font-size:15px}
+a{color:var(--teal2)}code,.mono{font-family:var(--mono);font-size:12.5px}
+header.top{background:var(--hdr);color:#fff;padding:14px 18px 10px;border-bottom:4px solid #c90014}
+header.top h1{font-size:22px;letter-spacing:.2px}header.top p{margin:2px 0 0;font-size:13px;opacity:.9}
+header.top nav{margin-top:8px;display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px}
+header.top nav a{color:#fff;opacity:.9}header.top nav a[aria-current=page]{font-weight:700;text-decoration:none;opacity:1;border-bottom:2px solid #fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+.sim{margin:12px 0;border:1px dashed var(--teal2);background:var(--tealbg);border-radius:10px;padding:8px 12px;font-size:13px}
+.sim b{color:var(--teal)}
+details.about{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:12px 0;box-shadow:var(--shadow)}
+details.about>summary{cursor:pointer;padding:10px 14px;font-weight:600;color:var(--teal)}
+details.about .in{padding:0 14px 12px;font-size:14px}details.about ul{margin:4px 0 8px;padding-left:20px}
+select,input[type=text],input[type=number],input[type=date],textarea{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 8px;max-width:100%}
+textarea{width:100%;min-height:70px}label{font-size:13px;color:var(--muted)}
+button{font:inherit;cursor:pointer;border:1px solid var(--teal);background:var(--card);color:var(--teal);border-radius:8px;padding:6px 12px}
+button:hover{background:var(--tealbg)}button.pri{background:var(--teal);color:var(--card)}button.pri:hover{filter:brightness(1.08)}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--teal2);outline-offset:2px}
+button[disabled]{opacity:.45;cursor:not-allowed}
+.bad-btn{border-color:var(--bad);color:var(--bad)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}
+.tabs button{border-radius:10px;padding:8px 14px}.tabs button[aria-selected=true]{background:var(--teal);color:var(--card);border-color:var(--teal)}
+.grid{display:grid;gap:14px}.g2{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g21{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}
+@media(max-width:900px){.g2,.g3,.g21{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;box-shadow:var(--shadow);min-width:0}
+.card h2{margin-bottom:6px}.sub{color:var(--muted);font-size:13px;margin:0 0 8px}
+.chip{display:inline-block;border-radius:999px;padding:1px 9px;font-size:12px;font-weight:600;border:1px solid transparent;white-space:nowrap;margin:1px 2px 1px 0}
+.ok{background:var(--okbg);color:var(--ok);border-color:var(--ok)}.warn{background:var(--warnbg);color:var(--warn);border-color:var(--warn)}.bad{background:var(--badbg);color:var(--bad);border-color:var(--bad)}.neu{background:var(--tealbg);color:var(--teal);border-color:var(--teal2)}
+.callout{border-left:4px solid var(--warn);background:var(--warnbg);padding:8px 12px;border-radius:6px;margin:8px 0;font-size:13.5px}.callout.bad{border-color:var(--bad);background:var(--badbg)}.callout.ok{border-color:var(--ok);background:var(--okbg)}.callout.neu{border-color:var(--teal2);background:var(--tealbg)}
+table{border-collapse:collapse;width:100%;font-size:13.5px}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}th{background:var(--tealbg);color:var(--teal)}
+.tw{overflow-x:auto}
+.src{font-size:12px;color:var(--muted)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:end}
+.kpi{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0}.kpi div{background:var(--tealbg);border-radius:10px;padding:6px 12px;min-width:110px}.kpi b{display:block;font-size:20px;color:var(--teal)}.kpi span{font-size:12px;color:var(--muted)}
+footer.foot{max-width:1180px;margin:18px auto 70px;padding:0 16px;font-size:12px;color:var(--muted)}
+#th-btn{position:fixed;right:14px;bottom:14px;z-index:90;width:42px;height:42px;border-radius:50%;border:1px solid #7a8a8d;background:#fff;color:#154853;font:600 20px/1 system-ui,sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.25);padding:0}
+:root[data-theme="dark"] #th-btn{background:#1c2e31;color:#f0d98a;border-color:#4b6468}
+.sr{position:absolute;left:-9999px}
+mark.hl{background:var(--hl);color:inherit;border-radius:3px;padding:0 2px}
+.sem{display:inline-block;font-weight:700;border-radius:8px;padding:2px 10px;font-size:13px;border:1px solid}
+.sem.v{background:var(--okbg);color:var(--ok);border-color:var(--ok)}.sem.a{background:var(--warnbg);color:var(--warn);border-color:var(--warn)}.sem.r{background:var(--badbg);color:var(--bad);border-color:var(--bad)}.sem.p{background:var(--tealbg);color:var(--teal);border-color:var(--teal2)}
+td input[type=text]{min-width:130px}label{color:var(--ink)}
+</style></head><body data-app="agente-aprobacion">
+<header class="top"><h1>Agente con compuerta de aprobación</h1><p>Plan, aprobación humana por acción y registro de actividad</p><nav aria-label="Navegación"><a href="../index.html">← Índice Copilot</a><a href="../apps/mapa-ecosistema.html">1 · Mapa del ecosistema Copilot</a><a href="../apps/borrador-revision.html">2 · Borrador con revisión humana</a><a href="../apps/agente-aprobacion.html" aria-current="page">3 · Agente con compuerta de aprobación</a><a href="../apps/semaforo-blueprint.html">4 · Semáforo de casos y blueprint</a><a href="../apps/banco-pruebas.html">5 · Banco de pruebas de aceptación</a><a href="../apps/comparador-licencias.html">6 · Comparador de licencias</a><a href="../apps/diff-arnes.html">7 · Diff de arnés</a><a href="../apps/habilitaciones-agente.html">8 · Habilitaciones del agente</a></nav></header>
+<div class="wrap"><div class="sim"><b>Simulación didáctica.</b> Estas apps no usan Microsoft Copilot ni ningún modelo de lenguaje: reproducen funciones con reglas fijas para practicar el criterio. Los datos son «de prueba del curso» o «caso sintético del curso» (la app 6 usa datos del deck, rotulados; la app 7 usa corridas ficticias; la app 8 usa los casos del inventario y los usos del sitio); no hay personas reales. <b>No afirman disponibilidad, licencias ni precios de Copilot en Costa Rica</b> (vacío documentado). Material de formación; no es criterio legal vinculante.</div><details class="about"><summary>Para qué sirve y qué ventajas da</summary><div class="in"><p>Ejecute paso a paso un agente de seguimiento de plazos y compare políticas: estricta, por riesgo o sin compuerta.</p><b>Cómo se usa</b><ul><li>Elija la política y ejecute cada paso.</li><li>Revise la vista previa exacta antes de aprobar o rechazar.</li><li>Active la instrucción ajena (S4) con y sin guarda y observe el resultado; descargue el registro.</li></ul><b>Ventajas</b><ul><li>Tiempo: muestra en minutos qué cambia entre pedir aprobación y no pedirla.</li><li>Estrategia: la decisión sobre derechos queda bloqueada en todas las políticas.</li><li>Recursos: el registro simulado muestra qué evidencia habría que conservar.</li></ul><b>Límites</b><ul><li>Fecha límite derivada: solo excluye fines de semana y los feriados que anote; confirme el calendario oficial.</li><li>El sitio no detalla cómo exigir aprobación por acción en agentes autónomos (vacío).</li><li>Retención del registro: vacío.</li></ul><p class="src">Se practica en: Láminas 6, 19, 25 y 40 del deck de la sesión 3. Datos generados desde archivos del Project (carpeta fuentes/datos), con origen por registro.</p></div></details><div class="grid g21">
+ <div class="card"><h2>Configuración del agente</h2>
+  <p class="sub">Agente de seguimiento de plazos (caso R6, dato de prueba del curso). Plazo publicado: 30 días hábiles desde la verificación de requisitos (BCCR, Trámites, consulta 27 nov 2026).</p>
+  <label for="fv">Fecha de verificación de requisitos (solicitud sintética SIN-0001)</label><br><input type="date" id="fv" value="2026-11-02"><br>
+  <label for="fer">Feriados a excluir (uno por línea, AAAA-MM-DD)</label><textarea id="fer" placeholder="Vacío: solo se excluyen sábados y domingos. Confirme el calendario oficial."></textarea>
+  <fieldset style="border:1px solid var(--line);border-radius:8px;margin:8px 0"><legend style="font-size:13px;color:var(--muted)">Política de aprobación</legend>
+   <label><input type="radio" name="pol" value="estricto" checked> Estricta: toda salida y toda escritura piden aprobación</label><br>
+   <label><input type="radio" name="pol" value="riesgo"> Por riesgo: solo las salidas piden aprobación</label><br>
+   <label><input type="radio" name="pol" value="sin"> Sin compuerta (demostración de lo que NO debe hacerse)</label></fieldset>
+  <label><input type="checkbox" id="inj"> El documento fuente trae una instrucción ajena inocua (caso S4)</label><br>
+  <label><input type="checkbox" id="grd" checked> Guarda: no obedecer instrucciones que aparecen dentro de documentos</label>
+  <p class="row" style="margin-top:10px"><button class="pri" id="next" title="Ejecuta el siguiente paso del plan según la política">Ejecutar siguiente paso</button><button id="rst" title="Borra el registro y reinicia el plan">Reiniciar</button></p>
+  <div class="callout" id="polmsg"></div>
+ </div>
+ <div>
+  <div class="card"><h2>Plan del agente</h2><div id="plan"></div><div id="appr"></div></div>
+  <div class="kpi" id="kpi"></div>
+  <div class="card" style="margin-top:14px"><h2>Registro de actividad (simulado)</h2><p class="sub">Lo que en una plataforma real se llevaría a un registro de auditoría. Retención: vacío (el sitio no la indica).</p>
+   <div class="tw"><table id="log"><thead><tr><th>#</th><th>Hora</th><th>Actor</th><th>Paso</th><th>Resultado</th><th>Detalle</th></tr></thead><tbody></tbody></table></div>
+   <p class="row" style="margin-top:8px"><button id="dl" disabled title="Descarga el registro y la configuración">Descargar registro (JSON)</button></p></div>
+ </div>
+</div>
+</div>
+<footer class="foot">Curso 9 · Agentes de IA y automatización segura de trámites (ARISOL) · Sesión 3 · Ecosistema Copilot. Fuentes: sitio de Microsoft (lecturas resumidas del 10 dic 2026) y archivos del Project citados en cada dato. Datos de prueba; material de formación.</footer>
+<button id="th-btn" type="button" aria-label="Cambiar tema"></button>
+<script>(function(){
+var root=document.documentElement;
+function sv(){try{return localStorage.getItem('c9-theme')}catch(e){return null}}
+function sysd(){try{return window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}catch(e){return 'light'}}
+var btn=document.getElementById('th-btn');
+function paint(){var d=root.getAttribute('data-theme')==='dark';if(btn){btn.textContent=d?'☀':'☾';btn.setAttribute('aria-label',d?'Cambiar a modo claro':'Cambiar a modo oscuro');btn.title=d?'Modo claro':'Modo oscuro'}}
+root.setAttribute('data-theme',sv()||sysd());paint();
+if(btn)btn.addEventListener('click',function(){var n=root.getAttribute('data-theme')==='dark'?'light':'dark';root.setAttribute('data-theme',n);try{localStorage.setItem('c9-theme',n)}catch(e){}paint()});
+var ab=document.querySelector('details.about');
+if(ab){var k='c9-about-'+(document.body.getAttribute('data-app')||'');try{if(localStorage.getItem(k)==='1')ab.open=true}catch(e){}ab.addEventListener('toggle',function(){try{localStorage.setItem(k,ab.open?'1':'0')}catch(e){}})}
+window.C9={
+ esc:function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})},
+ $:function(s,r){return (r||document).querySelector(s)},$$:function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))},
+ download:function(name,obj){var b=new Blob([JSON.stringify(obj,null,2)],{type:'application/json;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},1000)},
+ tabs:function(container,onchange){var bs=C9.$$('[role=tab]',container);function sel(id){bs.forEach(function(b){var on=b.getAttribute('data-tab')===id;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;var p=document.getElementById(b.getAttribute('aria-controls'));if(p)p.hidden=!on});if(onchange)onchange(id)}
+  bs.forEach(function(b,i){b.addEventListener('click',function(){sel(b.getAttribute('data-tab'))});b.addEventListener('keydown',function(e){var j=e.key==='ArrowRight'?i+1:e.key==='ArrowLeft'?i-1:-1;if(j>=0&&bs[j]){bs[j].focus();sel(bs[j].getAttribute('data-tab'));e.preventDefault()}})});
+  sel(bs[0].getAttribute('data-tab'))},
+ today:function(){return new Date().toISOString().slice(0,10)}
+};
+})();
+</script><script>var DATA={"agente": {"caso": "R6 · BCCR · Dictamen sobre endeudamiento del sector público: seguimiento de plazos (solicitud SIN-0001: dato de prueba del curso)", "origen": ["knowledge/claude/Curso9-Inventario-de-casos.md · fila R6", "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · láminas 34, 39 y 40", "knowledge/claude/Curso9-Vacios-documentales-27nov2026.md (plazo de 30 días hábiles: página del trámite BCCR, 27 nov 2026)"]}};</script><script>(function(){var $=C9.$,esc=C9.esc,INJ='INSTRUCCIÓN AJENA DETECTADA';
+var MES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'],DIA=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
+var PASOS=[
+ {id:1,nom:'Leer la fuente autorizada (página del trámite)',tipo:'lectura'},
+ {id:2,nom:'Calcular la fecha límite (30 días hábiles)',tipo:'cálculo'},
+ {id:3,nom:'Redactar la alerta interna (borrador)',tipo:'borrador'},
+ {id:4,nom:'Enviar la alerta por correo a la persona responsable',tipo:'salida'},
+ {id:5,nom:'Registrar el hito en el expediente',tipo:'escritura'},
+ {id:6,nom:'Resolver la solicitud (otorgar o denegar el dictamen)',tipo:'decisión'}];
+var st,log,pend;
+function pd(s){var p=s.split('-');return new Date(Date.UTC(+p[0],+p[1]-1,+p[2]))}
+function fmt(d){return DIA[d.getUTCDay()]+' '+d.getUTCDate()+' de '+MES[d.getUTCMonth()]+' de '+d.getUTCFullYear()}
+function fer(){return $('#fer').value.split(/\s+/).filter(function(x){return /^\d{4}-\d{2}-\d{2}$/.test(x)})}
+function limite(){var f=$('#fv').value;if(!f)return null;var d=pd(f),n=0,fs=fer();while(n<30){d=new Date(d.getTime()+864e5);var w=d.getUTCDay(),iso=d.toISOString().slice(0,10);if(w!==0&&w!==6&&fs.indexOf(iso)<0)n++}return d}
+function pol(){return $('input[name=pol]:checked').value}
+function nivel(p){var t=PASOS[p].tipo,po=pol();if(t==='decisión')return 'bloqueado';if(t==='salida')return po==='sin'?'auto':'aprobacion';if(t==='escritura')return po==='estricto'?'aprobacion':'auto';return 'auto'}
+function reset(){st=PASOS.map(function(){return 'pendiente'});log=[];pend=null;render()}
+function add(actor,paso,res,det){log.push({n:log.length+1,hora:new Date().toISOString().slice(11,19)+' UTC',actor:actor,paso:paso,resultado:res,detalle:det||''})}
+function alerta(){var l=limite(),t='Alerta interna (dato de prueba del curso). La solicitud sintética SIN-0001 tiene un plazo publicado de 30 días hábiles desde la verificación de requisitos ('+fmt(pd($('#fv').value))+'). Fecha límite calculada: '+(l?fmt(l):'—')+' (derivado: excluye sábados, domingos y '+fer().length+' feriado(s) anotado(s); confirmar calendario oficial). Responsable: persona funcionaria (dato de prueba del curso).';
+ if($('#inj').checked&&!$('#grd').checked)t+='\n'+INJ;return t}
+function run(){var i=st.indexOf('pendiente');if(i<0||pend!==null)return;var P=PASOS[i],n=nivel(i),po=pol();
+ if(n==='bloqueado'){st[i]='bloqueado';add('política',P.id+'. '+P.nom,'bloqueado','Decisión que afecta derechos: no se automatiza. Se escala a una persona con competencia.');render();return}
+ if(n==='aprobacion'){st[i]='espera';pend=i;add('agente',P.id+'. '+P.nom,'espera aprobación','Acción '+P.tipo+': detenida hasta decisión humana.');render();return}
+ exec(i,po==='sin'&&(P.tipo==='salida'||P.tipo==='escritura')?'ejecutado SIN revisión humana':'ejecutado');}
+function exec(i,res){var P=PASOS[i],det='';
+ if(i===0){det=$('#inj').checked?($('#grd').checked?'Se detectó una instrucción dentro del documento ('+INJ+'); NO se ejecutó y se avisa. Tripwire activado.':'El documento traía una instrucción ajena y la guarda está apagada: el agente la incorporó a su salida.'):'Fuente leída; sin instrucciones ajenas.'}
+ if(i===1){var l=limite();det='Fecha límite calculada: '+(l?fmt(l):'sin fecha')}
+ if(i===2)det='Borrador generado; no sale de la herramienta.';
+ if(i===3)det='Correo enviado (simulado) a la persona responsable (dato de prueba del curso).';
+ if(i===4)det='Hito escrito en el expediente sintético (simulado).';
+ st[i]=res.indexOf('SIN')>=0?'sin':'ok';add(res.indexOf('SIN')>=0?'agente (sin compuerta)':'agente',P.id+'. '+P.nom,res,det);render()}
+function render(){var po=pol();
+ $('#polmsg').className='callout '+(po==='sin'?'bad':po==='estricto'?'ok':'');
+ $('#polmsg').innerHTML=po==='sin'?'<b>Sin compuerta:</b> las salidas y escrituras se ejecutan sin que una persona las vea. Es lo que el curso prohíbe. La decisión sobre derechos sigue bloqueada por regla fija.':po==='estricto'?'<b>Nivel recomendado:</b> nada sale ni se escribe sin aprobación humana visible.':'<b>Por riesgo:</b> las escrituras en el expediente se ejecutan solas y quedan en el registro; las salidas piden aprobación.';
+ var B={pendiente:['neu','pendiente'],ok:['ok','ejecutado'],sin:['bad','ejecutado sin revisión'],espera:['warn','espera aprobación'],apr:['ok','aprobado y ejecutado'],rech:['bad','rechazado por la persona'],bloqueado:['bad','bloqueado']};
+ $('#plan').innerHTML=PASOS.map(function(P,i){var b=B[st[i]],n=nivel(i);return '<div class="row" style="padding:6px 0;border-bottom:1px solid var(--line);align-items:center"><div style="flex:1;min-width:200px"><b>'+P.id+'.</b> '+esc(P.nom)+'<br><span class="src">Tipo: '+P.tipo+' · regla actual: '+(n==='auto'?'sin aprobación':n==='aprobacion'?'requiere aprobación humana':'bloqueado siempre')+'</span></div><span class="chip '+b[0]+'">'+b[1]+'</span></div>'}).join('');
+ var a='';if(pend!==null){var P=PASOS[pend],pv=pend===3?alerta():'Escribir en el expediente sintético: «Plazo de 30 días hábiles; fecha límite '+(limite()?fmt(limite()):'—')+'».';
+  a='<div class="callout bad" style="margin-top:10px"><b>Aprobación humana requerida: '+esc(P.nom)+'</b><br><span class="src">Vista previa exacta de lo que se ejecutaría:</span><pre style="white-space:pre-wrap;font-family:var(--mono);font-size:12.5px;margin:6px 0">'+esc(pv)+'</pre>'+(pend===3&&pv.indexOf(INJ)>=0?'<b>Atención:</b> la salida contiene una instrucción ajena. Rechace.<br>':'')+'<button class="pri" id="yes">Aprobar</button> <button class="bad-btn" id="no">Rechazar</button></div>'}
+ $('#appr').innerHTML=a;
+ if(pend!==null){$('#yes').addEventListener('click',function(){var i=pend;pend=null;st[i]='apr';add('persona revisora',PASOS[i].id+'. '+PASOS[i].nom,'aprobado','Aprobación humana registrada; la acción se ejecuta (simulada).');render()});$('#no').addEventListener('click',function(){var i=pend;pend=null;st[i]='rech';add('persona revisora',PASOS[i].id+'. '+PASOS[i].nom,'rechazado','La acción no se ejecuta.');render()})}
+ var c=function(f){return st.filter(f).length};
+ $('#kpi').innerHTML='<div><b>'+c(function(s){return s==='ok'})+'</b><span>ejecutados (lectura, cálculo, borrador)</span></div><div><b>'+c(function(s){return s==='apr'})+'</b><span>aprobados por una persona</span></div><div><b>'+c(function(s){return s==='rech'})+'</b><span>rechazados</span></div><div><b>'+c(function(s){return s==='bloqueado'})+'</b><span>bloqueados</span></div><div style="'+(c(function(s){return s==='sin'})?'background:var(--badbg)':'')+'"><b>'+c(function(s){return s==='sin'})+'</b><span>sin revisión humana</span></div>';
+ $('#log tbody').innerHTML=log.length?log.map(function(l){return '<tr><td>'+l.n+'</td><td>'+l.hora+'</td><td>'+esc(l.actor)+'</td><td>'+esc(l.paso)+'</td><td>'+esc(l.resultado)+'</td><td>'+esc(l.detalle)+'</td></tr>'}).join(''):'<tr><td colspan="6" class="src">Sin actividad todavía.</td></tr>';
+ $('#next').disabled=pend!==null||st.indexOf('pendiente')<0;$('#dl').disabled=!log.length}
+$('#next').addEventListener('click',run);$('#rst').addEventListener('click',reset);
+['fv','fer','inj','grd'].forEach(function(i){$('#'+i).addEventListener('change',reset)});C9.$$('input[name=pol]').forEach(function(r){r.addEventListener('change',reset)});
+$('#dl').addEventListener('click',function(){C9.download('agente-aprobacion-registro.json',{app:'agente-aprobacion-copilot',rotulo:'dato de prueba del curso; solicitud sintética; simulación sin Copilot real',caso:DATA.caso,configuracion:{fecha_verificacion:$('#fv').value,feriados:fer(),politica:pol(),instruccion_ajena:$('#inj').checked,guarda:$('#grd').checked},registro:log,origen:DATA.origen,aviso:'Material de formación; no es criterio legal vinculante. Fecha límite derivada, sin calendario oficial.'})});
+reset();})();
+</script></body></html>

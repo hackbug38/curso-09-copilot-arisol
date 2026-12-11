@@ -1,0 +1,22 @@
+(function(){var $=C9.$,esc=C9.esc,CAP=DATA.capas,sel=CAP[0].n;
+function stack(){var h='';CAP.forEach(function(c){h+='<button role="option" aria-selected="'+(c.n===sel)+'" data-n="'+c.n+'" class="'+(c.n===sel?'pri':'')+'" style="display:block;width:100%;text-align:left;margin:0 0 8px;padding:10px 12px" title="'+esc(c.resumen)+'"><b>'+c.n+' · '+esc(c.nombre)+'</b><br><small>'+esc(c.componentes.slice(0,5).join(' · '))+'</small></button>'});$('#stack').innerHTML=h;
+ C9.$$('#stack button').forEach(function(b){b.addEventListener('click',function(){sel=+b.getAttribute('data-n');stack();detail()})})}
+function detail(){var c=CAP.filter(function(x){return x.n===sel})[0];
+ var ar=DATA.arnes.filter(function(a){return c.arnes.indexOf(a.pieza)>=0});
+ var h='<h2>Capa '+c.n+' · '+esc(c.nombre)+'</h2><p class="sub">'+esc(c.resumen)+'</p><p>'+c.componentes.map(function(x){return '<span class="chip neu">'+esc(x)+'</span>'}).join('')+'</p><h3>Qué dice el sitio</h3><ul>'+c.sitio.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>';
+ if(ar.length){h+='<h3>Lectura con el arnés (derivado)</h3><div class="tw"><table><thead><tr><th>Pieza del arnés</th><th>Dónde aparece en el sitio</th><th>Pregunta</th></tr></thead><tbody>'+ar.map(function(a){return '<tr><td>'+esc(a.pieza)+'</td><td>'+esc(a.sitio)+'</td><td><b>'+esc(a.pregunta)+'</b></td></tr>'}).join('')+'</tbody></table></div>'}
+ if(c.vacios.length)h+='<h3>Vacíos asociados</h3><p>'+c.vacios.map(function(v){return '<button class="chip warn" data-v="'+esc(v)+'" title="Ir al registro de vacíos">'+esc(v)+'</button>'}).join(' ')+'</p>';
+ h+='<p class="src">Origen: '+c.origen.map(esc).join(' · ')+'</p>';$('#detail').innerHTML=h;
+ C9.$$('#detail [data-v]').forEach(function(b){b.addEventListener('click',function(){$('#t-vacios').click();flt=b.getAttribute('data-v');vac();var r=C9.$$('#vt tbody tr').filter(function(t){return t.getAttribute('data-t')===flt})[0];if(r)r.scrollIntoView({block:'center'})})})}
+var flt='';
+function tipos(){$('#tipos').innerHTML=DATA.tipos.map(function(t){return '<div class="card"><h2>'+esc(t.nombre)+'</h2><p>'+esc(t.desc)+'</p><p class="sub">'+esc(t.caso)+'</p><div class="callout neu">En el curso (derivado): '+esc(t.curso)+'</div><p class="src">'+t.origen.map(esc).join(' · ')+'</p></div>'}).join('');
+ $('#constr').innerHTML=DATA.constructores.map(function(t){return '<div><h3>'+esc(t.nombre)+'</h3><p>'+esc(t.desc)+'</p><p class="src">'+t.origen.map(esc).join(' · ')+'</p></div>'}).join('')}
+var st={};try{st=JSON.parse(sessionStorage.getItem('c9-cop-vac')||'{}')}catch(e){}
+function save(){try{sessionStorage.setItem('c9-cop-vac',JSON.stringify(st))}catch(e){}}
+function capasDe(t){return CAP.filter(function(c){return c.vacios.indexOf(t)>=0}).map(function(c){return c.n}).join(', ')||'—'}
+function vac(){var tb=$('#vt tbody'),n=0;tb.innerHTML=DATA.vacios.map(function(v,i){var s=st[v.tema]||{e:'abierto',f:''};if(s.e==='verificado')n++;
+ return '<tr data-t="'+esc(v.tema)+'"'+(flt===v.tema?' style="outline:3px solid var(--teal2)"':'')+'><td><select data-i="'+i+'" data-k="e" aria-label="Estado de '+esc(v.tema)+'"><option value="abierto"'+(s.e==='abierto'?' selected':'')+'>Abierto</option><option value="verificado"'+(s.e==='verificado'?' selected':'')+'>Verificado</option></select></td><td><b>'+esc(v.tema)+'</b></td><td>'+esc(v.texto)+'</td><td>'+capasDe(v.tema)+'</td><td><input type="text" data-i="'+i+'" data-k="f" value="'+esc(s.f)+'" placeholder="URL o documento, y fecha" aria-label="Fuente verificada de '+esc(v.tema)+'" style="width:100%"></td></tr>'}).join('');
+ $('#vk').innerHTML='<div><b>'+DATA.vacios.length+'</b><span>vacíos</span></div><div><b>'+n+'</b><span>verificados por usted</span></div><div><b>'+(DATA.vacios.length-n)+'</b><span>abiertos</span></div>';
+ C9.$$('#vt [data-i]').forEach(function(el){el.addEventListener('change',function(){var v=DATA.vacios[+el.getAttribute('data-i')];st[v.tema]=st[v.tema]||{e:'abierto',f:''};st[v.tema][el.getAttribute('data-k')]=el.value;save();if(el.getAttribute('data-k')==='e')vac()})})}
+$('#vdl').addEventListener('click',function(){C9.download('copilot-registro-vacios.json',{app:'mapa-ecosistema-copilot',generado:C9.today(),nota:'Verificación hecha por la persona usuaria; la app no consulta ninguna fuente.',registros:DATA.vacios.map(function(v){var s=st[v.tema]||{e:'abierto',f:''};return {vacio:v.tema,falta:v.texto,estado:s.e,fuente_verificada:s.f,origen:v.origen}})})});
+C9.tabs($('#tabs'));stack();detail();tipos();vac();})();

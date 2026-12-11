@@ -1,0 +1,17 @@
+[
+ {
+  "nombre": "Agent Builder",
+  "desc": "Agentes rápidos y sencillos. Se inicia con «Nuevo agente» en el panel izquierdo de Microsoft Copilot. Se pueden exportar a Copilot Studio.",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 16"
+  ]
+ },
+ {
+  "nombre": "Copilot Studio",
+  "desc": "Soluciones robustas con mayor control: lenguaje natural o pro-code (Microsoft 365 Agent SDK); fundamentar en datos, integrar acciones, flujos para temas críticos, probar y mejorar.",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 16",
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 17"
+  ]
+ }
+]

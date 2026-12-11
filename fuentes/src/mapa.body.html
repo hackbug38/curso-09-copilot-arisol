@@ -1,0 +1,26 @@
+<div class="tabs" role="tablist" id="tabs" aria-label="Secciones del mapa">
+ <button role="tab" id="t-capas" data-tab="capas" aria-controls="p-capas" title="Cinco capas del ecosistema">1 · Capas</button>
+ <button role="tab" id="t-tipos" data-tab="tipos" aria-controls="p-tipos" title="Tipos de agentes y formas de crearlos">2 · Tipos de agentes</button>
+ <button role="tab" id="t-vacios" data-tab="vacios" aria-controls="p-vacios" title="Lo que el sitio no dice">3 · Vacíos por verificar</button>
+</div>
+<section id="p-capas" role="tabpanel" aria-labelledby="t-capas">
+ <div class="grid g21">
+  <div class="card"><h2>Mapa en cinco capas</h2><p class="sub">Esquema del docente (derivado) a partir del sitio de Microsoft, consulta 10 dic 2026. Elija una capa.</p>
+   <div id="stack" role="listbox" aria-label="Capas del ecosistema"></div>
+   <p class="src">Lectura: la capa 5 gobierna lo que ocurre en las capas inferiores.</p></div>
+  <div class="card" id="detail" aria-live="polite"></div>
+ </div>
+</section>
+<section id="p-tipos" role="tabpanel" aria-labelledby="t-tipos" hidden>
+ <div class="grid g3" id="tipos"></div>
+ <div class="card" style="margin-top:14px"><h2>Dos formas de crear agentes</h2><div class="grid g2" id="constr" style="grid-template-columns:repeat(2,minmax(0,1fr))"></div>
+  <div class="callout">El sitio no explica cómo exigir aprobación humana por acción en agentes autónomos (vacío). En el curso, esa compuerta es obligatoria antes de cualquier salida.</div></div>
+</section>
+<section id="p-vacios" role="tabpanel" aria-labelledby="t-vacios" hidden>
+ <div class="card"><h2>Registro de vacíos antes de impartir</h2>
+  <p class="sub">Ocho ausencias constatadas en las lecturas del sitio. Ninguna se cierra con suposiciones: se abre la página en el navegador, se verifica y se anota fuente y fecha.</p>
+  <div class="kpi" id="vk"></div>
+  <div class="tw"><table id="vt"><thead><tr><th>Estado</th><th>Vacío</th><th>Qué falta saber</th><th>Capas</th><th>Fuente verificada y fecha (suya)</th></tr></thead><tbody></tbody></table></div>
+  <p class="row" style="margin-top:10px"><button class="pri" id="vdl" title="Guarda el registro de verificación en un archivo JSON">Descargar registro (JSON)</button></p>
+ </div>
+</section>

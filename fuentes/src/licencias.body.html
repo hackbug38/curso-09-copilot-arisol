@@ -1,0 +1,33 @@
+<div class="tabs" role="tablist" id="tabs" aria-label="Secciones del comparador">
+ <button role="tab" id="t-cmp" data-tab="cmp" aria-controls="p-cmp" title="Comparar productos lado a lado">1 · Comparar productos</button>
+ <button role="tab" id="t-nec" data-tab="nec" aria-controls="p-nec" title="Marcar necesidades y ver qué cubre cada producto según el deck">2 · Por necesidad</button>
+ <button role="tab" id="t-ver" data-tab="ver" aria-controls="p-ver" title="Anotar precio, moneda, disponibilidad en Costa Rica y su fuente">3 · Mi verificación (precio y Costa Rica)</button>
+</div>
+<section id="p-cmp" role="tabpanel" aria-labelledby="t-cmp">
+ <div class="callout"><b>Precio y disponibilidad en Costa Rica: por verificar.</b> En el deck la moneda se leyó como «¤» y para Costa Rica precio y moneda no constan (vacío). Esta app no los afirma: anótelos en la pestaña 3, con su fuente, y aparecerán aquí.</div>
+ <div class="card"><h2>Comparación por capacidades y requisitos</h2>
+  <p class="sub">Contenido de las láminas 12-19 y 48 del deck (consulta del 10 dic 2026). «No consta en el deck» no significa que el producto no lo ofrezca: significa que la lectura del sitio no lo recogió.</p>
+  <fieldset style="border:0;padding:0;margin:0 0 8px"><legend class="sub">Productos a comparar</legend><div id="psel" class="row"></div></fieldset>
+  <div class="row" style="margin-bottom:8px"><label><input type="checkbox" id="dif"> Solo filas con diferencias</label> <label><input type="checkbox" id="deck"> Mostrar la cifra de la lámina 48 (moneda ilegible, sin verificar)</label></div>
+  <div class="tw"><table id="ct"><thead></thead><tbody></tbody></table></div>
+  <p class="src" id="cmpsrc"></p></div>
+</section>
+<section id="p-nec" role="tabpanel" aria-labelledby="t-nec" hidden>
+ <div class="card"><h2>¿Qué necesita?</h2><p class="sub">Marque las capacidades que busca para el piloto.</p><div id="nl" style="columns:2 360px;column-gap:24px"></div></div>
+ <div class="card" aria-live="polite" style="margin-top:14px"><h2>Qué cubre cada producto (según el deck)</h2><div id="nres"></div></div>
+</section>
+<section id="p-ver" role="tabpanel" aria-labelledby="t-ver" hidden>
+ <div class="card"><h2>Precio y moneda verificados por usted</h2>
+  <p class="sub">Abra la página oficial para su país de facturación y anote lo que vea. Un precio cuenta como verificado solo con monto, moneda, estado «Verificado» y fuente con fecha. La app no consulta ninguna página.</p>
+  <div class="kpi" id="vk"></div>
+  <div class="tw"><table id="vt"><thead><tr><th>Producto</th><th>Monto</th><th>Moneda</th><th>Unidad de cobro</th><th>Impuestos</th><th>Fuente y fecha (suya)</th><th>Estado</th></tr></thead><tbody></tbody></table></div></div>
+ <div class="card" style="margin-top:14px"><h2>Disponibilidad y licencia en Costa Rica</h2>
+  <p class="sub">Vacío documentado: del deck solo consta que Costa Rica figura en el selector de país de facturación. Anote lo que confirme en el centro de ayuda de Microsoft o con una cuenta de prueba.</p>
+  <div class="tw"><table id="crt"><thead><tr><th>Producto</th><th>Resultado de su verificación</th><th>Fuente y fecha (suya)</th><th>Nota</th></tr></thead><tbody></tbody></table></div></div>
+ <div class="card" style="margin-top:14px"><h2>Estimación con sus cifras verificadas</h2>
+  <p class="sub">Solo calcula con precios que usted verificó y que son por usuario/mes. No se mezclan monedas ni se agregan impuestos.</p>
+  <div class="row"><div><label for="usr">Número de usuarios</label><br><input type="number" id="usr" min="1" step="1" value="50"></div></div>
+  <div id="est" aria-live="polite" style="margin-top:8px"></div></div>
+ <div class="card" style="margin-top:14px"><h2>Vacíos que esta app no cierra</h2><ul id="vac"></ul>
+  <p class="row" style="margin-top:10px"><button class="pri" id="dl" title="Guarda su verificación en un archivo JSON">Descargar verificación (JSON)</button></p></div>
+</section>

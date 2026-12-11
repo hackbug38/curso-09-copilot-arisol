@@ -1,0 +1,74 @@
+[
+ {
+  "uso": "Análisis de contratos",
+  "ejemplo": "Examinar miles de contratos e identificar cláusulas arriesgadas",
+  "semaforo_propuesto": "AMARILLO",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 31"
+  ]
+ },
+ {
+  "uso": "Investigación jurídica",
+  "ejemplo": "Localizar jurisprudencia que respalde una postura",
+  "semaforo_propuesto": "AMARILLO",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 31"
+  ]
+ },
+ {
+  "uso": "Revisión de documentos",
+  "ejemplo": "Revisar grandes volúmenes en la fase de descubrimiento",
+  "semaforo_propuesto": "AMARILLO",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 31"
+  ]
+ },
+ {
+  "uso": "Asistencia en litigios",
+  "ejemplo": "Organizar pruebas y predecir resultados",
+  "semaforo_propuesto": "ROJO si valora o predice; AMARILLO si organiza",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 31"
+  ]
+ },
+ {
+  "uso": "Redacción de documentos",
+  "ejemplo": "Personalizar un contrato estándar para un cliente",
+  "semaforo_propuesto": "AMARILLO",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 31"
+  ]
+ },
+ {
+  "uso": "Diligencia debida",
+  "ejemplo": "Revisar registros y contratos en una fusión",
+  "semaforo_propuesto": "AMARILLO",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 31"
+  ]
+ },
+ {
+  "uso": "Supervisión de cumplimiento",
+  "ejemplo": "Comprobar el cumplimiento de leyes de protección de datos",
+  "semaforo_propuesto": "AMARILLO (señalar); ROJO si sanciona",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 31"
+  ]
+ },
+ {
+  "uso": "Propiedad intelectual",
+  "ejemplo": "Seguimiento de registros y vigilancia de infracciones",
+  "semaforo_propuesto": "VERDE (fuentes públicas)",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 31"
+  ]
+ },
+ {
+  "uso": "Admisión de clientes",
+  "ejemplo": "Automatizar recopilación y análisis de datos del cliente",
+  "semaforo_propuesto": "AMARILLO (Ley 8968)",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 31"
+  ]
+ }
+]

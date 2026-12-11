@@ -1,0 +1,58 @@
+[
+ {
+  "tema": "Costa Rica",
+  "texto": "Disponibilidad por función y licencia: solo consta el selector de país de facturación",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 28"
+  ]
+ },
+ {
+  "tema": "Residencia de datos",
+  "texto": "No se dice dónde se procesan ni almacenan los datos de Costa Rica",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 28"
+  ]
+ },
+ {
+  "tema": "Contrato de encargado",
+  "texto": "No consta el contrato; Reglamento arts. 29 a 31 y 40 a 43",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 28"
+  ]
+ },
+ {
+  "tema": "Retención de registros",
+  "texto": "No constan plazos de conservación de indicaciones ni de auditoría",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 28"
+  ]
+ },
+ {
+  "tema": "Aprobación por acción",
+  "texto": "Cómo exigirla en agentes autónomos no se detalla",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 28"
+  ]
+ },
+ {
+  "tema": "Riesgos agénticos",
+  "texto": "Inyección de instrucciones, memoria y cadena de suministro: no constan",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 28"
+  ]
+ },
+ {
+  "tema": "Exactitud",
+  "texto": "Sin tasas de error ni de alucinación",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 28"
+  ]
+ },
+ {
+  "tema": "Circular 031-2026",
+  "texto": "Nombra ChatGPT, Gemini y NotebookLM; no menciona Copilot",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 28"
+  ]
+ }
+]

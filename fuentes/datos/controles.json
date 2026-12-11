@@ -1,0 +1,56 @@
+[
+ {
+  "control": "Permisos mínimos",
+  "sitio": "Copilot respeta permisos y etiquetas (jurídico); privilegios mínimos con Entra y acceso condicional (Studio)",
+  "cr": "Ley 8968 art. 10 seguridad (p. 14); Reglamento arts. 34 a 37",
+  "estado": "Verificar inquilino",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 25"
+  ]
+ },
+ {
+  "control": "Registro de actividad",
+  "sitio": "Registros de auditoría a Purview (Studio); inventario y actividad de agentes (Agent 365)",
+  "cr": "Reglamento arts. 38 y 39 (incidentes); Circular 3.9 (nota de herramienta, modelo, proveedor, fecha, finalidad)",
+  "estado": "Retención: vacío",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 25"
+  ]
+ },
+ {
+  "control": "Aprobación humana",
+  "sitio": "«Los abogados siguen revisando y aprobando» (cita de cliente, jurídico); aprobaciones en ALM y antes de publicar (Studio, Agent 365)",
+  "cr": "Circular 1.1, 1.2 y 3.8 (responsabilidad final humana y supervisión directa)",
+  "estado": "Cómo exigirla: vacío",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 25"
+  ]
+ },
+ {
+  "control": "Finalidad y minimización",
+  "sitio": "No trata el principio de finalidad en sentido jurídico",
+  "cr": "Ley 8968 art. 6 (pp. 7-8); Circular 2.3 y 3.7",
+  "estado": "Vacío del sitio",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 26"
+  ]
+ },
+ {
+  "control": "Encargado y transferencia",
+  "sitio": "Mismas condiciones contractuales que Exchange y SharePoint; datos en la región geográfica del usuario (cuál: no consta)",
+  "cr": "Reglamento arts. 29 a 31 y 40 a 43; Ley 8968 art. 14 (p. 16)",
+  "estado": "Contrato/DPA: vacío",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 26"
+  ]
+ },
+ {
+  "control": "Uso para entrenamiento",
+  "sitio": "Datos no usados para entrenar modelos base (enterprise)",
+  "cr": "Circular 2.1: verificar que pueda deshabilitarse, o no ingresar datos personales o sensibles",
+  "estado": "Contrastar con contrato",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 26"
+  ]
+ }
+]

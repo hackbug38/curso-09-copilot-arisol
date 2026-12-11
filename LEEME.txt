@@ -1,0 +1,21 @@
+Curso 9 · Apps demo de Microsoft Copilot (ARISOL) · 10 dic 2026
+
+CÓMO USAR: descomprima/copie toda la carpeta y abra index.html. Sin conexión, sin instalación.
+index.html                       Índice
+apps/mapa-ecosistema.html        1 Mapa del ecosistema Copilot (capas, tipos de agentes, vacíos)
+apps/borrador-revision.html      2 Borrador con revisión humana (Word/Outlook/Investigador, simulado)
+apps/agente-aprobacion.html      3 Agente con compuerta de aprobación (seguimiento de plazos R6)
+apps/semaforo-blueprint.html     4 Semáforo de casos y blueprint del agente
+apps/banco-pruebas.html          5 Banco de pruebas de aceptación (agente simulado R1/S4)
+apps/comparador-licencias.html   6 Comparador de licencias (capacidades y requisitos; precio y Costa Rica por verificar)
+apps/diff-arnes.html             7 Diff de arnés (base vs candidatos, veredictos, aprobación humana; corridas ficticias)
+apps/habilitaciones-agente.html  8 Habilitaciones del agente (qué habilitar, condicionar o apagar según el caso de ESPH, BCCR o del sitio)
+fuentes/                         Código de construcción y datos (JSON) con origen por registro
+
+NOTAS
+- Apps 1 a 5, 7 y 8: simulaciones con reglas fijas; la 6 compara datos del deck. Ninguna usa Copilot ni modelos de lenguaje. La 7 se basa en ideas de google-research/harness2 (Apache 2.0), que no es una función de Microsoft.
+- Datos «de prueba del curso» o «caso sintético del curso»; sin personas reales (la app 6 usa datos del deck, rotulados; la app 7 usa corridas ficticias; la app 8 usa los casos del inventario y los usos del sitio).
+- No afirman disponibilidad, licencias ni precios de Copilot en Costa Rica (vacío documentado).
+- Versión para el deck v3 (11 dic 2026): las apps 4, 5 y 8 arrancan en modo ejercicio (sin respuestas precargadas; la propuesta del curso aparece después de responder o predecir); la app 4 suma la pestaña «Ronda de auditoría»; las referencias «lámina N» usan la numeración del deck v3.
+- Modo claro/oscuro en todas. Material de formación; no es criterio legal vinculante.
+- Regenerar: python3 fuentes/build.py <carpeta_salida> (requiere datos/ ya generados).

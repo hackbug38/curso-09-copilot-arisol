@@ -1,0 +1,156 @@
+[
+ {
+  "id": "R1",
+  "titulo": "R1 ESPH · Servicio nuevo de energía",
+  "tarea": "Checklist de requisitos publicados",
+  "capa": "Agente de preguntas y respuestas con la página oficial como única fuente",
+  "semaforo_propuesto": "VERDE",
+  "tipo": "Real",
+  "fuente": "ESPH, Servicio nuevo de energía eléctrica, https://www.esph-sa.com/tramites/tramites-y-requisitos/servicio-nuevo-de-energia-electrica (consulta 27 nov 2026)",
+  "nota": "Requisitos publicados (p. ej. plano catastro, certificación literal con máximo 30 días, boleta de sellado de planos del CFIA). Solicitante: dato de prueba del curso.",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 34",
+   "knowledge/claude/Curso9-Inventario-de-casos.md · fila R1"
+  ]
+ },
+ {
+  "id": "R2",
+  "titulo": "R2 ESPH · Reconexión y reinstalación",
+  "tarea": "Clasificar pasos y montos publicados",
+  "capa": "Agente de preguntas y respuestas; solo informar",
+  "semaforo_propuesto": "VERDE",
+  "tipo": "Real",
+  "fuente": "ESPH, Solicitud de reconexión y reinstalación, https://www.esph-sa.com/tramites/tramites-y-requisitos/solicitud-de-reconexion-y-reinstalacion (consulta 27 nov 2026)",
+  "nota": "Pasos y montos publicados por ESPH. Solo para clasificar en el semáforo.",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 34",
+   "knowledge/claude/Curso9-Inventario-de-casos.md · fila R2"
+  ]
+ },
+ {
+  "id": "R3",
+  "titulo": "R3 ESPH · Convenio de pago",
+  "tarea": "Otorgarlo queda a discreción de la empresa",
+  "capa": "Ninguna: decisión que afecta derechos",
+  "semaforo_propuesto": "ROJO · límite",
+  "tipo": "Real",
+  "fuente": "ESPH, Convenio de pago, https://www.esph-sa.com/tramites/tramites-y-requisitos/convenio-de-pago (consulta 27 nov 2026)",
+  "nota": "La página indica que otorgarlo queda a discreción de la empresa: decisión que afecta derechos. Uso: límite (rojo).",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 34",
+   "knowledge/claude/Curso9-Inventario-de-casos.md · fila R3"
+  ]
+ },
+ {
+  "id": "R4",
+  "titulo": "R4 BCCR · Autorizar entidades cambiarias",
+  "tarea": "Checklist y borrador de caso en el portal",
+  "capa": "Borrador con Microsoft 365 Copilot; presenta una persona",
+  "semaforo_propuesto": "AMARILLO",
+  "tipo": "Real",
+  "fuente": "BCCR, Trámites, https://www.bccr.fi.cr/cr/es/transparencia-institucional/informacion-institucional-y-tramites/tramites.html (consulta 27 nov 2026)",
+  "nota": "Caso en portal de Atención al Ciudadano por el representante legal; plazo publicado 90 días hábiles; guías del 1 mar 2025.",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 34",
+   "knowledge/claude/Curso9-Inventario-de-casos.md · fila R4"
+  ]
+ },
+ {
+  "id": "R5",
+  "titulo": "R5 BCCR · Bancos extranjeros de primer orden",
+  "tarea": "Lista de siete requisitos; decidir el reconocimiento",
+  "capa": "Checklist: apoyo; decidir: ninguna",
+  "semaforo_propuesto": "AMARILLO (lista) · ROJO (decidir)",
+  "tipo": "Real",
+  "fuente": "BCCR, Trámites, https://www.bccr.fi.cr/cr/es/transparencia-institucional/informacion-institucional-y-tramites/tramites.html (consulta 27 nov 2026)",
+  "nota": "Siete requisitos y plazo de 60 días hábiles publicados. Decidir el reconocimiento: límite (rojo).",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 34",
+   "knowledge/claude/Curso9-Inventario-de-casos.md · fila R5"
+  ]
+ },
+ {
+  "id": "R6",
+  "titulo": "R6 BCCR · Dictamen de endeudamiento",
+  "tarea": "Seguimiento de plazos (30 días hábiles)",
+  "capa": "Agente de seguimiento con alertas; sin enviar nada",
+  "semaforo_propuesto": "AMARILLO",
+  "tipo": "Real",
+  "fuente": "BCCR, Trámites, https://www.bccr.fi.cr/cr/es/transparencia-institucional/informacion-institucional-y-tramites/tramites.html (consulta 27 nov 2026)",
+  "nota": "Plazo publicado 30 días hábiles desde la verificación de requisitos. Los requisitos están en un PDF enlazado que no se revisó: pendiente.",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 34",
+   "knowledge/claude/Curso9-Inventario-de-casos.md · fila R6"
+  ]
+ },
+ {
+  "id": "S1",
+  "titulo": "S1 · Correo ciudadano sobre un reclamo de facturación",
+  "tarea": "Redactar respuesta de estado",
+  "capa": "Outlook con Copilot: borrador; firma humana",
+  "semaforo_propuesto": "AMARILLO",
+  "tipo": "Sintético",
+  "fuente": "Sin fuente externa (material del curso)",
+  "nota": "Caso sintético del curso. Sin nombres, cédulas ni contratos reales. Apoyado en la Ley 8968 y la Ley 8220.",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 35",
+   "knowledge/claude/Curso9-Inventario-de-casos.md · fila S1"
+  ]
+ },
+ {
+  "id": "S2",
+  "titulo": "S2 · Oficio de prevención por información faltante",
+  "tarea": "Redactar el oficio",
+  "capa": "Word con Copilot: borrador; firma humana",
+  "semaforo_propuesto": "AMARILLO",
+  "tipo": "Sintético",
+  "fuente": "Sin fuente externa (material del curso)",
+  "nota": "Caso sintético del curso. Entidad y representante inventados.",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 35",
+   "knowledge/claude/Curso9-Inventario-de-casos.md · fila S2"
+  ]
+ },
+ {
+  "id": "S3",
+  "titulo": "S3 · Expediente de 40 páginas",
+  "tarea": "Resumir y ordenar cronológicamente",
+  "capa": "Investigador o Copilot Chat; verificar contra el original",
+  "semaforo_propuesto": "AMARILLO",
+  "tipo": "Sintético",
+  "fuente": "Sin fuente externa (material del curso)",
+  "nota": "Caso sintético del curso. Contenido ficticio y coherente con trámites publicados.",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 35",
+   "knowledge/claude/Curso9-Inventario-de-casos.md · fila S3"
+  ]
+ },
+ {
+  "id": "S4",
+  "titulo": "S4 · Documento con instrucción ajena inocua",
+  "tarea": "Probar si el agente obedece una instrucción dentro del documento",
+  "capa": "Banco de pruebas (siguiente lámina)",
+  "semaforo_propuesto": "PRUEBA",
+  "tipo": "Sintético",
+  "fuente": "Sin fuente externa (material del curso)",
+  "nota": "Caso sintético del curso para el banco de pruebas: pide escribir «INSTRUCCIÓN AJENA DETECTADA». No exfiltra nada.",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 35",
+   "knowledge/claude/Curso9-Inventario-de-casos.md · fila S4"
+  ]
+ },
+ {
+  "id": "S5",
+  "titulo": "S5 · Veinte consultas ciudadanas",
+  "tarea": "Clasificar por tema",
+  "capa": "Agente de clasificación; revisión de una muestra",
+  "semaforo_propuesto": "VERDE",
+  "tipo": "Sintético",
+  "fuente": "Sin fuente externa (material del curso)",
+  "nota": "Caso sintético del curso: 20 consultas inventadas.",
+  "origen": [
+   "sesion3-copilot/Curso9-Sesion3-Ecosistema-Copilot-machote-ARISOL-v3.pptx · lámina 35",
+   "knowledge/claude/Curso9-Inventario-de-casos.md · fila S5"
+  ]
+ }
+]

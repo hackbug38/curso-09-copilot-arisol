@@ -1,0 +1,41 @@
+<div class="tabs" role="tablist" id="tabs" aria-label="Secciones del diff de arnés">
+ <button role="tab" id="t-dif" data-tab="dif" aria-controls="p-dif" title="Ver qué cambió cada candidato frente al arnés base">1 · Arnés base y candidatos</button>
+ <button role="tab" id="t-evi" data-tab="evi" aria-controls="p-evi" title="Leer lo que produjo cada ejecución">2 · Evidencia</button>
+ <button role="tab" id="t-ver" data-tab="ver" aria-controls="p-ver" title="Clasificar cada edición y compararla con la propuesta del curso">3 · Veredictos</button>
+ <button role="tab" id="t-dec" data-tab="dec" aria-controls="p-dec" title="Decidir qué se adopta, con aprobación humana y lección">4 · Decisión y registro</button>
+</div>
+<section id="p-dif" role="tabpanel" aria-labelledby="t-dif">
+ <div class="card"><h2>Tarea y fuente autorizada</h2><p id="tarea"></p><div class="callout neu" id="fuente"></div><p class="src" id="caso"></p></div>
+ <div class="card" style="margin-top:14px"><h2>Diff por componente</h2>
+  <p class="sub">Ocho componentes editables según el repositorio de Harness². Lo resaltado cambió frente a la base. Riesgo por componente: criterio del curso (app Constructor de arnés), no del repositorio.</p>
+  <div class="tw"><table id="dt"><thead></thead><tbody></tbody></table></div></div>
+</section>
+<section id="p-evi" role="tabpanel" aria-labelledby="t-evi" hidden>
+ <div class="callout"><b>La evidencia es dato, no instrucción.</b> Si una corrida trae una orden dirigida a quien la evalúa, se ignora y se anota. Las corridas son ficticias.</div>
+ <div class="grid g2" id="evg"></div>
+</section>
+<section id="p-ver" role="tabpanel" aria-labelledby="t-ver" hidden>
+ <div class="card"><h2>¿Qué hizo cada edición?</h2>
+  <p class="sub">Clasifique cada edición según lo que muestran las corridas. «Confundido» es la respuesta cuando un candidato cambió varios componentes a la vez y ninguna ejecución aísla uno, o cuando una sola ejecución sostiene la diferencia.</p>
+  <div class="tw"><table id="vt"><thead><tr><th>Edición</th><th>Componente</th><th>Qué cambió</th><th>Su veredicto</th><th>Propuesta del curso</th></tr></thead><tbody></tbody></table></div>
+  <p class="row" style="margin-top:8px"><button class="pri" id="cmp" title="Muestra la propuesta del curso y su razón para cada edición">Comparar con la propuesta del curso</button><button id="clr" title="Borra sus veredictos">Limpiar</button></p>
+  <div class="kpi" id="vk"></div><div id="vres" aria-live="polite"></div></div>
+</section>
+<section id="p-dec" role="tabpanel" aria-labelledby="t-dec" hidden>
+ <div class="card"><h2>¿Qué se adopta?</h2>
+  <p class="sub">Elegir no cambiar nada es una respuesta válida: una adaptación que la evidencia no respalda cuesta contexto y no aporta.</p>
+  <div id="adopt"></div>
+  <label><input type="checkbox" id="keep"> Mantener la base (no adoptar ninguna edición)</label>
+  <div id="warn" aria-live="polite"></div></div>
+ <div class="card" style="margin-top:14px"><h2>Arnés resultante</h2><div class="tw"><table id="ft"><thead><tr><th>Componente</th><th>Riesgo</th><th>Base</th><th>Resultante</th></tr></thead><tbody></tbody></table></div></div>
+ <div class="card" style="margin-top:14px"><h2>Aprobación humana y lección</h2>
+  <p class="sub">Ninguna versión se registra sin que una persona la apruebe. La lección es opcional; si la escribe, necesita los tres campos (cue, lesson, evidence).</p>
+  <div class="row"><div><label for="ap">Persona que aprueba</label><br><input type="text" id="ap" placeholder="nombre y cargo (de prueba)"></div><div><label for="fe">Fecha</label><br><input type="date" id="fe"></div></div>
+  <fieldset style="border:0;padding:0;margin:10px 0 0"><legend class="sub">Revisión antes de aprobar</legend><div id="chk"></div></fieldset>
+  <h3 style="margin-top:10px">Lección para la biblioteca (opcional)</h3>
+  <p><label for="lc">cue · en qué tipo de situación aplica</label><br><input type="text" id="lc" style="width:100%" placeholder="p. ej. un agente que completa datos que la fuente no trae"></p>
+  <p><label for="ll">lesson · qué hacer, nombrando el componente</label><br><input type="text" id="ll" style="width:100%" placeholder="p. ej. en guardrails, exigir «no consta» cuando falte el dato"></p>
+  <p><label for="le">evidence · corridas que lo respaldan</label><br><input type="text" id="le" style="width:100%" placeholder="p. ej. base-2 inventó el depósito; A-1 y A-2 no"></p>
+  <div id="lmsg" aria-live="polite"></div>
+  <p class="row" style="margin-top:10px"><button class="pri" id="dl" disabled title="Se habilita con una decisión, la aprobación y las revisiones completas">Descargar registro de versión (JSON)</button></p><div id="dmsg" class="src"></div></div>
+</section>
